@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,7 +33,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:heat-flow-corrections
+ihfc:heat-flow-correction
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "Flags recording whether an effect that can bias heat-flow data was present, and whether it was considered or corrected."@en ;
@@ -59,7 +59,7 @@ ihfc:heat-flow-corrections
         :uncorrected ,
         :unrecognized ,
         :unspecified ;
-    skos:prefLabel "Correction flags"@en ;
+    skos:prefLabel "Correction flag"@en ;
     skos:scopeNote "Lists the values allowed in the fields corr_IS_flag, corr_T_flag, corr_S_flag, corr_E_flag, corr_TOPO_flag, corr_PAL_flag, corr_SUR_flag, corr_CONV_flag and corr_HR_flag of the Global Heat Flow Database."@en ;
 .
 
@@ -177,9 +177,9 @@ ihfc:heat-flow-corrections
     skos:altLabel "Considered – p"@en ;
     skos:definition "In-situ pressure was taken into account for the reported thermal conductivity value."@en ;
     skos:hiddenLabel "Considered - p"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Pressure considered"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :considered-pT
@@ -188,9 +188,9 @@ ihfc:heat-flow-corrections
     skos:altLabel "Considered – pT"@en ;
     skos:definition "Both in-situ pressure and in-situ temperature were taken into account for the reported thermal conductivity value."@en ;
     skos:hiddenLabel "Considered - pT"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Pressure and temperature considered"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :considered-T
@@ -199,9 +199,9 @@ ihfc:heat-flow-corrections
     skos:altLabel "Considered – T"@en ;
     skos:definition "In-situ temperature was taken into account for the reported thermal conductivity value."@en ;
     skos:hiddenLabel "Considered - T"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Temperature considered"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :corrected
@@ -210,19 +210,19 @@ ihfc:heat-flow-corrections
     skos:altLabel "Corrected (specify)"@en ;
     skos:definition "An instrumental correction other than tilt or drift was applied to the measured temperatures."@en ;
     skos:hiddenLabel "Corrected (specify in comments)"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Corrected"@en ;
     skos:scopeNote "Specify the correction in the comments."@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :drift-corrected
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The measured temperatures were corrected for drift of the temperature instrument."@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Drift corrected"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :not-considered
@@ -231,18 +231,18 @@ ihfc:heat-flow-corrections
     skos:altLabel "not Considered"@en ;
     skos:definition "Neither in-situ pressure nor in-situ temperature was taken into account for the reported thermal conductivity value."@en ;
     skos:hiddenLabel "not considered"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Not considered"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :present-corrected
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The effect was present and a correction for it was applied to the reported heat-flow value."@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Present and corrected"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :present-insignificant
@@ -251,27 +251,27 @@ ihfc:heat-flow-corrections
     skos:altLabel "Present not significant"@en ;
     skos:definition "The effect was present but too small to matter, so no correction was applied to the reported heat-flow value."@en ;
     skos:hiddenLabel "Present not significant"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Present and not significant"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :present-uncorrected
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The effect was present and no correction for it was applied to the reported heat-flow value."@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Present and not corrected"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :tilt-corrected
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The measured temperatures were corrected for the tilt of the probe."@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Tilt corrected"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :uncorrected
@@ -279,9 +279,9 @@ ihfc:heat-flow-corrections
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "No instrumental correction was applied to the measured temperatures."@en ;
     skos:hiddenLabel "not corrected"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Not corrected"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :unrecognized
@@ -289,15 +289,15 @@ ihfc:heat-flow-corrections
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The authors did not identify whether the effect is present at the site."@en ;
     skos:hiddenLabel "not recognized"@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Not recognized"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .
 
 :unspecified
     a skos:Concept ;
     skos:definition "It is not stated or not known whether the effect applies."@en ;
-    skos:inScheme ihfc:heat-flow-corrections ;
+    skos:inScheme ihfc:heat-flow-correction ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:heat-flow-corrections ;
+    skos:topConceptOf ihfc:heat-flow-correction ;
 .

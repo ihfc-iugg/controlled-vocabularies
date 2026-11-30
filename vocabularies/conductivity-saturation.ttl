@@ -53,7 +53,7 @@ ihfc:conductivity-saturation
         :saturated-in-situ ,
         :saturated-measured ,
         :unspecified ;
-    skos:prefLabel "Thermal conductivity saturation states"@en ;
+    skos:prefLabel "Thermal conductivity saturation state"@en ;
     skos:scopeNote "Lists the values allowed in the field tc_saturation of the Global Heat Flow Database."@en ;
 .
 

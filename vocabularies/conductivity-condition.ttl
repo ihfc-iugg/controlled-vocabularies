@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-conditions/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-condition/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,7 +33,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:conductivity-conditions
+ihfc:conductivity-condition
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "The pressure and temperature conditions under which thermal conductivity was measured, and whether they were recorded, replicated or corrected to in-situ conditions."@en ;
@@ -56,7 +56,7 @@ ihfc:conductivity-conditions
         :replicated-pT ,
         :unrecorded-ambient ,
         :unspecified ;
-    skos:prefLabel "Thermal conductivity measurement conditions"@en ;
+    skos:prefLabel "Thermal conductivity measurement condition"@en ;
     skos:scopeNote "Lists the values allowed in the field tc_pT_conditions of the Global Heat Flow Database."@en ;
 .
 
@@ -89,45 +89,45 @@ ihfc:conductivity-conditions
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     skos:definition "The conductivity was determined at the actual pressure and temperature of the depth interval of the heat-flow determination."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Actual in-situ (pT) conditions"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :corrected-p
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was measured under laboratory pressure and then corrected to the pressure of the target depth."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Corrected in-situ (p)"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :corrected-pT
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was measured under laboratory pressure and temperature and then corrected to the pressure and temperature of the target depth."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Corrected in-situ (pT)"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :corrected-T
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was measured under laboratory temperature and then corrected to the temperature of the target depth."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Corrected in-situ (T)"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :recorded-ambient
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was measured at ambient laboratory pressure and temperature, and those conditions were recorded."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Recorded ambient pT conditions"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :replicated-p
@@ -136,9 +136,9 @@ ihfc:conductivity-conditions
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     skos:definition "The conductivity was measured in the laboratory with the pressure of the target depth replicated."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Replicated in-situ (p)"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :replicated-pT
@@ -147,9 +147,9 @@ ihfc:conductivity-conditions
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     skos:definition "The conductivity was measured in the laboratory with the pressure and temperature of the target depth replicated."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Replicated in-situ (pT)"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :replicated-T
@@ -158,24 +158,24 @@ ihfc:conductivity-conditions
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     skos:definition "The conductivity was measured in the laboratory with the temperature of the target depth replicated."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Replicated in-situ (T)"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :unrecorded-ambient
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was measured at ambient laboratory pressure and temperature, and those conditions were not recorded."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Unrecorded ambient pT conditions"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .
 
 :unspecified
     a skos:Concept ;
     skos:definition "The pressure and temperature conditions of the conductivity are not specified."@en ;
-    skos:inScheme ihfc:conductivity-conditions ;
+    skos:inScheme ihfc:conductivity-condition ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:conductivity-conditions ;
+    skos:topConceptOf ihfc:conductivity-condition ;
 .

@@ -59,7 +59,7 @@ ihfc:heat-flow-method
         :numerical ,
         :other ,
         :unspecified ;
-    skos:prefLabel "Heat-flow methods"@en ;
+    skos:prefLabel "Heat-flow method"@en ;
     skos:scopeNote "Lists the values allowed in the field q_method of the Global Heat Flow Database."@en ;
 .
 

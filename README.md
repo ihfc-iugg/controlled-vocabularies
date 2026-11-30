@@ -36,11 +36,11 @@ Creative Commons Attribution 4.0 International licence (CC BY 4.0).
 
 ## Vocabularies
 
-### Thermal conductivity measurement conditions
+### Thermal conductivity measurement condition
 
-- **Name:** `conductivity-conditions`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-conditions>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-conditions.ttl>
+- **Name:** `conductivity-condition`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-condition>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-condition.ttl>
 
 The pressure and temperature conditions under which thermal conductivity was measured, and whether they were recorded, replicated or corrected to in-situ conditions.
 
@@ -52,15 +52,15 @@ The pressure and temperature conditions under which thermal conductivity was mea
 
 Where the thermal conductivity used for a heat-flow value was measured, relative to the heat-flow site.
 
-### Thermal conductivity methods
+### Thermal conductivity method
 
-- **Name:** `conductivity-methods`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-methods.ttl>
+- **Name:** `conductivity-method`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-method>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-method.ttl>
 
 Methods used to determine thermal conductivity, by laboratory measurement, in-situ probe, well-log interpretation or estimation.
 
-### Thermal conductivity pressure and temperature functions
+### Thermal conductivity pressure and temperature function
 
 - **Name:** `conductivity-pt-function`
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-pt-function>
@@ -68,7 +68,7 @@ Methods used to determine thermal conductivity, by laboratory measurement, in-si
 
 Functions used to correct measured thermal conductivity for the effects of pressure (p), temperature (T) or both (pT).
 
-### Thermal conductivity saturation states
+### Thermal conductivity saturation state
 
 - **Name:** `conductivity-saturation`
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-saturation>
@@ -76,15 +76,15 @@ Functions used to correct measured thermal conductivity for the effects of press
 
 The saturation state of the rock when its thermal conductivity was measured.
 
-### Thermal conductivity sources
+### Thermal conductivity source
 
-- **Name:** `conductivity-sources`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-sources>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-sources.ttl>
+- **Name:** `conductivity-source`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-source>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-source.ttl>
 
 The material or data the thermal conductivity values were obtained from, such as core samples, well logs or the literature.
 
-### Thermal conductivity strategies
+### Thermal conductivity strategy
 
 - **Name:** `conductivity-strategy`
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-strategy>
@@ -92,15 +92,15 @@ The material or data the thermal conductivity values were obtained from, such as
 
 The strategy used to obtain thermal conductivity values for the depth interval of a heat-flow determination.
 
-### Exploration methods
+### Exploration method
 
-- **Name:** `exploration-methods`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/exploration-methods>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/exploration-methods.ttl>
+- **Name:** `exploration-method`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/exploration-method>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/exploration-method.ttl>
 
 The general means by which temperature sensors gained access to the rock, such as drilling, probing, mining or tunnelling.
 
-### Exploration purposes
+### Exploration purpose
 
 - **Name:** `exploration-purpose`
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/exploration-purpose>
@@ -108,23 +108,23 @@ The general means by which temperature sensors gained access to the rock, such a
 
 The main purpose of the original excavation that gave temperature sensors access to the rock.
 
-### Geographic environments
+### Geographic environment
 
-- **Name:** `geographic-environments`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/geographic-environments>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/geographic-environments.ttl>
+- **Name:** `geographic-environment`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/geographic-environment>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/geographic-environment.ttl>
 
 The basic geographic environment in which a heat-flow measurement was made, onshore or offshore.
 
-### Correction flags
+### Correction flag
 
-- **Name:** `heat-flow-corrections`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-corrections>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/heat-flow-corrections.ttl>
+- **Name:** `heat-flow-correction`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-correction>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/heat-flow-correction.ttl>
 
 Flags recording whether an effect that can bias heat-flow data was present, and whether it was considered or corrected.
 
-### Heat-flow methods
+### Heat-flow method
 
 - **Name:** `heat-flow-method`
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-method>
@@ -132,23 +132,23 @@ Flags recording whether an effect that can bias heat-flow data was present, and 
 
 Methods used to determine a heat-flow value from temperature and thermal conductivity data.
 
-### Heat-flow probe types
+### Heat-flow probe type
 
-- **Name:** `heat-flow-probes`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-probes>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/heat-flow-probes.ttl>
+- **Name:** `heat-flow-probe`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/heat-flow-probe>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/heat-flow-probe.ttl>
 
 Types of probe used to measure heat flow, mainly in marine settings.
 
-### Temperature correction methods
+### Temperature correction method
 
-- **Name:** `temperature-corrections`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/temperature-corrections>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/temperature-corrections.ttl>
+- **Name:** `temperature-correction`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/temperature-correction>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/temperature-correction.ttl>
 
 Methods used to correct measured temperatures for disturbances, such as those caused by drilling, before heat flow is derived.
 
-### Temperature methods
+### Temperature method
 
 - **Name:** `temperature-method`
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/temperature-method>

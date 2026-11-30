@@ -52,7 +52,7 @@ ihfc:conductivity-strategy
         :random ,
         :unspecified ,
         :well-log ;
-    skos:prefLabel "Thermal conductivity strategies"@en ;
+    skos:prefLabel "Thermal conductivity strategy"@en ;
     skos:scopeNote "Lists the values allowed in the field tc_strategy of the Global Heat Flow Database."@en ;
 .
 

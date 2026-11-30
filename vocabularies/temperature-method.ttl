@@ -79,7 +79,7 @@ ihfc:temperature-method
         :thermal-blanket ,
         :unspecified ,
         :xenolith ;
-    skos:prefLabel "Temperature methods"@en ;
+    skos:prefLabel "Temperature method"@en ;
     skos:scopeNote "Lists the values allowed in the fields T_method_top and T_method_bottom of the Global Heat Flow Database."@en ;
 .
 

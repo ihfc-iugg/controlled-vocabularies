@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/geographic-environments/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/geographic-environment/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,7 +33,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:geographic-environments
+ihfc:geographic-environment
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "The basic geographic environment in which a heat-flow measurement was made, onshore or offshore."@en ;
@@ -51,7 +51,7 @@ ihfc:geographic-environments
         :onshore-continental ,
         :onshore-lake-river ,
         :unspecified ;
-    skos:prefLabel "Geographic environments"@en ;
+    skos:prefLabel "Geographic environment"@en ;
     skos:scopeNote "Lists the values allowed in the field environment of the Global Heat Flow Database."@en ;
 .
 
@@ -76,40 +76,40 @@ ihfc:geographic-environments
 :offshore-continental
     a skos:Concept ;
     skos:definition "The site is under the sea on continental crust, for example on the continental shelf or slope."@en ;
-    skos:inScheme ihfc:geographic-environments ;
+    skos:inScheme ihfc:geographic-environment ;
     skos:prefLabel "Offshore (continental)"@en ;
-    skos:topConceptOf ihfc:geographic-environments ;
+    skos:topConceptOf ihfc:geographic-environment ;
 .
 
 :offshore-marine
     a skos:Concept ;
     skos:definition "The site is in the part of the ocean beyond the continental shelf edge. This includes deep-sea regions and open water with seamounts, mid-ocean ridges and abyssal plains."@en ;
-    skos:inScheme ihfc:geographic-environments ;
+    skos:inScheme ihfc:geographic-environment ;
     skos:prefLabel "Offshore (marine)"@en ;
-    skos:topConceptOf ihfc:geographic-environments ;
+    skos:topConceptOf ihfc:geographic-environment ;
 .
 
 :onshore-continental
     a skos:Concept ;
     skos:definition "The site is on land, on continental crust."@en ;
-    skos:inScheme ihfc:geographic-environments ;
+    skos:inScheme ihfc:geographic-environment ;
     skos:prefLabel "Onshore (continental)"@en ;
-    skos:topConceptOf ihfc:geographic-environments ;
+    skos:topConceptOf ihfc:geographic-environment ;
 .
 
 :onshore-lake-river
     a skos:Concept ;
     skos:definition "The site is on land but under inland water, for example the bed of a lake or river."@en ;
     skos:hiddenLabel "Onshore (lake-river-etc.)"@en ;
-    skos:inScheme ihfc:geographic-environments ;
+    skos:inScheme ihfc:geographic-environment ;
     skos:prefLabel "Onshore (lake, river, etc.)"@en ;
-    skos:topConceptOf ihfc:geographic-environments ;
+    skos:topConceptOf ihfc:geographic-environment ;
 .
 
 :unspecified
     a skos:Concept ;
     skos:definition "The geographic environment is not stated or not known."@en ;
-    skos:inScheme ihfc:geographic-environments ;
+    skos:inScheme ihfc:geographic-environment ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:geographic-environments ;
+    skos:topConceptOf ihfc:geographic-environment ;
 .

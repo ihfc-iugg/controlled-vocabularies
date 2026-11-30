@@ -19,6 +19,14 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   `T-birch-clark-1940`. The codes in `skos:notation` are unchanged. Each identifier the 2026.03
   submission template needs is listed beside the template's term for it in
   https://github.com/ihfc-iugg/controlled-vocabularies/issues/38.
+- Every vocabulary's name is singular, in its label and in its address, as the CGI vocabularies
+  it builds on do. `conductivity-conditions` is `conductivity-condition`, `conductivity-methods`
+  is `conductivity-method`, `conductivity-sources` is `conductivity-source`, `exploration-methods`
+  is `exploration-method`, `geographic-environments` is `geographic-environment`,
+  `heat-flow-corrections` is `heat-flow-correction`, `heat-flow-probes` is `heat-flow-probe` and
+  `temperature-corrections` is `temperature-correction`. Labels follow, so "Temperature methods"
+  is "Temperature method" and "Correction flags" is "Correction flag". Concept addresses move
+  with their vocabulary. Agreed in https://github.com/ihfc-iugg/controlled-vocabularies/issues/68.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is

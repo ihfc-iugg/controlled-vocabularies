@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/temperature-corrections/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/temperature-correction/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,7 +33,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:temperature-corrections
+ihfc:temperature-correction
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "Methods used to correct measured temperatures for disturbances, such as those caused by drilling, before heat flow is derived."@en ;
@@ -54,52 +54,52 @@ ihfc:temperature-corrections
         :other ,
         :uncorrected ,
         :unspecified ;
-    skos:prefLabel "Temperature correction methods"@en ;
+    skos:prefLabel "Temperature correction method"@en ;
     skos:scopeNote "Lists the values allowed in the fields T_corr_top and T_corr_bottom of the Global Heat Flow Database."@en ;
 .
 
 :AAPG
     a skos:Concept ;
     skos:definition "Empirical correction that adds a depth-dependent temperature increment to bottom-hole temperatures, from the AAPG Geothermal Survey of North America (Kehle, 1972)."@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "AAPG correction"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :cylinder-source
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Correction of a drilling disturbance by modelling the borehole as a cylindrical heat source that cools to the formation temperature after drilling."@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Cylinder source method"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :horner-plot
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Correction of a bottom-hole temperature by plotting temperature against the logarithm of a time ratio, using the time since circulation stopped, and extrapolating to the undisturbed formation temperature."@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Horner plot"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :inverse-numerical-modelling
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Correction of a drilling disturbance by numerically modelling the temperature recovery and adjusting the model until it fits the measured temperatures."@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Inverse numerical modelling"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :line-source-explosion
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Correction of a drilling disturbance by modelling the borehole as a line source of heat that relaxes after drilling."@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Line source explosion method"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :other
@@ -107,10 +107,10 @@ ihfc:temperature-corrections
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "A published correction that is not listed."@en ;
     skos:hiddenLabel "Other published correction (specify in comments)"@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Other published correction"@en ;
     skos:scopeNote "Give the author or DOI of the correction in the comments."@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :uncorrected
@@ -118,16 +118,16 @@ ihfc:temperature-corrections
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "No correction for drilling perturbations was applied to the temperature."@en ;
     skos:hiddenLabel "not corrected"@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Not corrected"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :unspecified
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "A correction was applied but the method is not specified."@en ;
-    skos:inScheme ihfc:temperature-corrections ;
+    skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:temperature-corrections ;
+    skos:topConceptOf ihfc:temperature-correction ;
 .

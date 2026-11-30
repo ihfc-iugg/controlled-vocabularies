@@ -88,7 +88,7 @@ ihfc:conductivity-pt-function
         :pT-ratcliffe-1960 ,
         :site-specific ,
         :unspecified ;
-    skos:prefLabel "Thermal conductivity pressure and temperature functions"@en ;
+    skos:prefLabel "Thermal conductivity pressure and temperature function"@en ;
     skos:scopeNote "Lists the values allowed in the field tc_pT_function of the Global Heat Flow Database."@en ;
 .
 

@@ -56,7 +56,7 @@ ihfc:exploration-purpose
         :tunneling ,
         :underground-storage ,
         :unspecified ;
-    skos:prefLabel "Exploration purposes"@en ;
+    skos:prefLabel "Exploration purpose"@en ;
     skos:scopeNote "Lists the values allowed in the field explo_purpose of the Global Heat Flow Database."@en ;
 .
 
