@@ -27,6 +27,10 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   `temperature-corrections` is `temperature-correction`. Labels follow, so "Temperature methods"
   is "Temperature method" and "Correction flags" is "Correction flag". Concept addresses move
   with their vocabulary. Agreed in https://github.com/ihfc-iugg/controlled-vocabularies/issues/68.
+- The heat-flow methods follow their review in https://github.com/ihfc-iugg/controlled-vocabularies/issues/63.
+  `bootstrap` is now `bootstrapping`, labelled "Bootstrapping method" with "Boot-strapping method"
+  as an alternative label. The definition of `other` reads "Any other heat-flow method not listed in
+  this vocabulary", and its scope note says to give details in the data template's comment field.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
