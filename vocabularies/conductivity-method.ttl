@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-methods/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-method/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,7 +33,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:conductivity-methods
+ihfc:conductivity-method
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "Methods used to determine thermal conductivity, by laboratory measurement, in-situ probe, well-log interpretation or estimation."@en ;
@@ -61,7 +61,7 @@ ihfc:conductivity-methods
         :water-content ,
         :well-log-deterministic ,
         :well-log-empirical ;
-    skos:prefLabel "Thermal conductivity methods"@en ;
+    skos:prefLabel "Thermal conductivity method"@en ;
     skos:scopeNote "Lists the values allowed in the field tc_method of the Global Heat Flow Database."@en ;
 .
 
@@ -110,9 +110,9 @@ ihfc:conductivity-methods
 :chlorine-content
     a skos:Concept ;
     skos:definition "The conductivity was estimated from the chlorine content."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Estimation - from chlorine content"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :laboratory-other
@@ -120,10 +120,10 @@ ihfc:conductivity-methods
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "A laboratory measurement method not listed here."@en ;
     skos:hiddenLabel "Lab - other (specify in comments)"@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Lab - other"@en ;
     skos:scopeNote "Specify the method in the comments."@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :line-source-full
@@ -131,9 +131,9 @@ ihfc:conductivity-methods
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:altLabel "Lab - line source / full space"@en ;
     skos:definition "Laboratory measurement with a line heat source in a full space, for example a needle probe."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Lab - line source - full space"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :line-source-half
@@ -141,27 +141,27 @@ ihfc:conductivity-methods
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:altLabel "Lab - line source / half space"@en ;
     skos:definition "Laboratory measurement with a line heat source in a half space, for example the TK04 device."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Lab - line source - half space"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :lithology
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was estimated by assigning published values to the lithology."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Estimation - from lithology and literature"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :mineral-composition
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "The conductivity was estimated from the mineral composition with a mixing model."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Estimation - from mineral composition"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :plane-source-full
@@ -169,9 +169,9 @@ ihfc:conductivity-methods
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:altLabel "Lab - plane source / full space"@en ;
     skos:definition "Laboratory measurement with a plane heat source in a full space, for example a Hot Disk transient plane source, a comparator apparatus or a divided bar."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Lab - plane source - full space"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :plane-source-half
@@ -179,67 +179,67 @@ ihfc:conductivity-methods
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:altLabel "Lab - plane source / half space"@en ;
     skos:definition "Laboratory measurement with a plane heat source in a half space, for example a modified transient plane source device."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Lab - plane source - half space"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :point-source
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Laboratory measurement with a point heat source, for example optical scanning with a thermal conductivity scanner."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Lab - point source"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :probe-continuous-heating
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "In-situ measurement in soft sediment by continuously heating a line source in the probe and recording the temperature rise."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Probe - continuous heating technique"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :probe-pulse
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "In-situ measurement in soft sediment by recording the temperature rise and decay after a calibrated heat pulse from a heater in the probe, as in the violin-bow probe."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Probe - pulse technique"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :unspecified
     a skos:Concept ;
     skos:definition "The method used to determine the conductivity is not specified."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :water-content
     a skos:Concept ;
     skos:altLabel "Estimation - from water content/porosity"@en ;
     skos:definition "The conductivity was estimated from the water content or the porosity."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Estimation - from water content-porosity"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :well-log-deterministic
     a skos:Concept ;
     skos:definition "The conductivity was calculated from well logs by deriving the rock composition and combining the conductivities of its components."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Well-log - deterministic approach"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .
 
 :well-log-empirical
     a skos:Concept ;
     skos:definition "The conductivity was calculated from well logs with an empirical equation that relates log readings to conductivity."@en ;
-    skos:inScheme ihfc:conductivity-methods ;
+    skos:inScheme ihfc:conductivity-method ;
     skos:prefLabel "Well-log - empirical equation"@en ;
-    skos:topConceptOf ihfc:conductivity-methods ;
+    skos:topConceptOf ihfc:conductivity-method ;
 .

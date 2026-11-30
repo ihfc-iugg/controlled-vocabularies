@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-sources/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-source/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,7 +33,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:conductivity-sources
+ihfc:conductivity-source
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "The material or data the thermal conductivity values were obtained from, such as core samples, well logs or the literature."@en ;
@@ -56,7 +56,7 @@ ihfc:conductivity-sources
         :outcrop-samples ,
         :unspecified ,
         :well-log ;
-    skos:prefLabel "Thermal conductivity sources"@en ;
+    skos:prefLabel "Thermal conductivity source"@en ;
     skos:scopeNote "Lists the values allowed in the field tc_source of the Global Heat Flow Database."@en ;
 .
 
@@ -96,81 +96,81 @@ ihfc:conductivity-sources
 :assumed-from-literature
     a skos:Concept ;
     skos:definition "The conductivity was not measured for this heat-flow determination. It was taken from published values."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Assumed from literature"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :core-log
     a skos:Concept ;
     skos:definition "The conductivity combines measurements on core samples with well-log data."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Core-log integration"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :core-samples
     a skos:Concept ;
     skos:definition "The conductivity was measured on rock core samples recovered from a borehole."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Core samples"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :cutting-samples
     a skos:Concept ;
     skos:definition "The conductivity was measured on rock cuttings brought up during drilling."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Cutting samples"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :in-situ-probe
     a skos:Concept ;
     skos:definition "The conductivity was measured in the ground with a probe, for example a probe pushed into soft sediment."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "In-situ probe"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :mineral-computation
     a skos:Concept ;
     skos:definition "The conductivity was calculated from the mineral composition of the rock, using the conductivities of the minerals."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Mineral computation"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :other
     a skos:Concept ;
     skos:definition "The conductivity comes from a source not listed here."@en ;
     skos:hiddenLabel "Other (specify in comments)"@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Other"@en ;
     skos:scopeNote "Specify the source in the comments."@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :outcrop-samples
     a skos:Concept ;
     skos:definition "The conductivity was measured on rock samples collected at the surface from outcrops."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Outcrop samples"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :unspecified
     a skos:Concept ;
     skos:definition "The source of the conductivity is not specified."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .
 
 :well-log
     a skos:Concept ;
     skos:definition "The conductivity was derived by interpreting well logs."@en ;
-    skos:inScheme ihfc:conductivity-sources ;
+    skos:inScheme ihfc:conductivity-source ;
     skos:prefLabel "Well-log interpretation"@en ;
-    skos:topConceptOf ihfc:conductivity-sources ;
+    skos:topConceptOf ihfc:conductivity-source ;
 .

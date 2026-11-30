@@ -5,7 +5,7 @@ documentation use these terms as defined here.
 
 | Term | Definition | Avoid |
 | --- | --- | --- |
-| **Vocabulary** | One SKOS concept scheme, held in one file under `vocabularies/`. The file name is the last part of the vocabulary's address (`heat-flow-method.ttl` is `https://w3id.org/ihfc-iugg/vocabularies/heat-flow-method`). | "list", "choices" |
+| **Vocabulary** | One SKOS concept scheme, held in one file under `vocabularies/`. Its name is singular, in the label and in the address ("Temperature method", `temperature-method`). The file name is the last part of the vocabulary's address (`heat-flow-method.ttl` is `https://w3id.org/ihfc-iugg/vocabularies/heat-flow-method`). | "list", "choices" |
 | **Concept** | One entry in a vocabulary (`skos:Concept`). It has a label and, eventually, a definition. | "term", "option", "value" |
 | **Collection** | A named group of concepts within one vocabulary (`skos:Collection`), such as the onshore and offshore geographic environments. A collection groups concepts and is not itself one. | "category" |
 | **Address** | The URI that identifies a vocabulary, concept or collection. A concept's address is its vocabulary's address, a slash, and its identifier. Once published, an address is permanent. | "URL", "ID" |
