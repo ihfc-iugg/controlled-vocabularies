@@ -146,7 +146,7 @@ Types of probe used to measure heat flow, mainly in marine settings.
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/temperature-correction>
 - **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/temperature-correction.ttl>
 
-Methods used to correct measured temperatures for disturbances, such as those caused by drilling, before heat flow is derived.
+Approach applied to correct a temperature measurement for drilling perturbations.
 
 ### Temperature method
 

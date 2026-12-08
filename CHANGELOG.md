@@ -31,6 +31,13 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   `bootstrap` is now `bootstrapping`, labelled "Bootstrapping method" with "Boot-strapping method"
   as an alternative label. The definition of `other` reads "Any other heat-flow method not listed in
   this vocabulary", and its scope note says to give details in the data template's comment field.
+- The temperature correction methods follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/65. `uncorrected` is now
+  `not-corrected` and `AAPG` is `aapg-correction`, with the old identifiers kept as hidden labels.
+  Every definition is rewritten, and each correction method cites the publication that describes
+  it. The vocabulary's scope note says different corrections can apply at different depths of a
+  heat-flow interval, `other` asks for the correction's authors or DOI in the data template's
+  comment field, and `unspecified` is for previously published data only.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
