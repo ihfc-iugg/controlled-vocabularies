@@ -36,7 +36,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 ihfc:temperature-correction
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
-    dcterms:description "Methods used to correct measured temperatures for disturbances, such as those caused by drilling, before heat flow is derived."@en ;
+    dcterms:description "Approach applied to correct a temperature measurement for drilling perturbations."@en ;
     dcterms:isPartOf <https://doi.org/10.5880/fidgeo.2026.065> ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -46,21 +46,26 @@ ihfc:temperature-correction
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     rdfs:seeAlso <https://github.com/ihfc-iugg/controlled-vocabularies> ;
     skos:hasTopConcept
-        :AAPG ,
+        :aapg-correction ,
         :cylinder-source ,
         :horner-plot ,
         :inverse-numerical-modelling ,
         :line-source-explosion ,
+        :not-corrected ,
         :other ,
-        :uncorrected ,
         :unspecified ;
     skos:prefLabel "Temperature correction method"@en ;
-    skos:scopeNote "Lists the values allowed in the fields T_corr_top and T_corr_bottom of the Global Heat Flow Database."@en ;
+    skos:scopeNote "Different corrections can be applied to the temperatures at different depths within a heat-flow interval, for example at its top and its bottom."@en ;
 .
 
-:AAPG
+:aapg-correction
     a skos:Concept ;
-    skos:definition "Empirical correction that adds a depth-dependent temperature increment to bottom-hole temperatures, from the AAPG Geothermal Survey of North America (Kehle, 1972)."@en ;
+    dcterms:bibliographicCitation "Kehle, R. O., Schoeppel, R. J., & DeFord, R. K. (1970). The AAPG Geothermal Survey of North America. Geothermics, 2, 358–367. https://doi.org/10.1016/0375-6505(70)90034-9"@en ;
+    dcterms:source
+        <https://doi.org/10.1016/0375-6505(70)90034-9> ,
+        <https://doi.org/10.1016/j.tecto.2023.229976> ;
+    skos:definition "Empirical correction that adds a depth-dependent temperature increment to bottom-hole temperatures to estimate the equilibrium formation temperature, developed for the AAPG Geothermal Survey of North America."@en ;
+    skos:hiddenLabel "AAPG"@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "AAPG correction"@en ;
     skos:topConceptOf ihfc:temperature-correction ;
@@ -68,8 +73,14 @@ ihfc:temperature-correction
 
 :cylinder-source
     a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Correction of a drilling disturbance by modelling the borehole as a cylindrical heat source that cools to the formation temperature after drilling."@en ;
+    dcterms:bibliographicCitation
+        "Goutorbe, B., Lucazeau, F., & Bonneville, A. (2007). Comparison of several BHT correction methods: a case study on an Australian data set. Geophysical Journal International, 170(2), 913–922. https://doi.org/10.1111/j.1365-246X.2007.03403.x"@en ,
+        "Leblanc, Y., Pascoe, L. J., & Jones, F. W. (1981). The temperature stabilization of a borehole. Geophysics, 46(9), 1301–1303. https://doi.org/10.1190/1.1441268"@en ;
+    dcterms:source
+        <https://doi.org/10.1016/j.tecto.2023.229976> ,
+        <https://doi.org/10.1111/j.1365-246X.2007.03403.x> ,
+        <https://doi.org/10.1190/1.1441268> ;
+    skos:definition "Analytical correction of bottom-hole temperatures that models the cooling by circulating drilling fluid as an instantaneous or continuous cylindrical heat sink of finite radius. The borehole radius and the thermal diffusivity of the rock are used to estimate the equilibrium formation temperature."@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Cylinder source method"@en ;
     skos:topConceptOf ihfc:temperature-correction ;
@@ -77,8 +88,9 @@ ihfc:temperature-correction
 
 :horner-plot
     a skos:Concept ;
+    dcterms:bibliographicCitation "Dowdle, W. L., & Cobb, W. M. (1975). Static formation temperature from well logs—an empirical method. Journal of Petroleum Technology, 27(11), 1326–1330."@en ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Correction of a bottom-hole temperature by plotting temperature against the logarithm of a time ratio, using the time since circulation stopped, and extrapolating to the undisturbed formation temperature."@en ;
+    skos:definition "Correction of bottom-hole temperatures measured repeatedly at the same depth. Temperature is plotted against the logarithm of a time ratio built from the mud circulation time and the time since circulation stopped, and extrapolated to infinite shut-in time to give the equilibrium formation temperature."@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Horner plot"@en ;
     skos:topConceptOf ihfc:temperature-correction ;
@@ -86,8 +98,11 @@ ihfc:temperature-correction
 
 :inverse-numerical-modelling
     a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Correction of a drilling disturbance by numerically modelling the temperature recovery and adjusting the model until it fits the measured temperatures."@en ;
+    dcterms:bibliographicCitation "Nielsen, S. B., Balling, N., & Christiansen, H. S. (1990). Formation temperatures determined from stochastic inversion of borehole observations. Geophysical Journal International, 101(3), 581–590. https://doi.org/10.1111/j.1365-246X.1990.tb05572.x"@en ;
+    dcterms:source
+        <https://doi.org/10.1016/j.tecto.2023.229976> ,
+        <https://doi.org/10.1111/j.1365-246X.1990.tb05572.x> ;
+    skos:definition "Correction of borehole temperatures by fitting numerical simulations of the drilling disturbance and the thermal recovery that follows it to the measured temperatures, giving the equilibrium formation temperature by inversion."@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Inverse numerical modelling"@en ;
     skos:topConceptOf ihfc:temperature-correction ;
@@ -95,39 +110,43 @@ ihfc:temperature-correction
 
 :line-source-explosion
     a skos:Concept ;
+    dcterms:bibliographicCitation "Lachenbruch, A. H., & Brewer, M. C. (1959). Dissipation of the temperature effect of drilling a well in Arctic Alaska. U.S. Geological Survey Bulletin, 1083-C, 73–109."@en ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Correction of a drilling disturbance by modelling the borehole as a line source of heat that relaxes after drilling."@en ;
+    skos:definition "Analytical correction of borehole temperatures that treats the drilling disturbance as an instantaneous line heat source or sink in a homogeneous medium. Temperatures are extrapolated against inverse shut-in time to the equilibrium formation temperature, assuming the mud circulation time is negligible."@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Line source explosion method"@en ;
+    skos:topConceptOf ihfc:temperature-correction ;
+.
+
+:not-corrected
+    a skos:Concept ;
+    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
+    skos:definition "No correction for drilling perturbations was applied to the temperature."@en ;
+    skos:hiddenLabel
+        "not corrected"@en ,
+        "uncorrected"@en ;
+    skos:inScheme ihfc:temperature-correction ;
+    skos:prefLabel "Not corrected"@en ;
     skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :other
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "A published correction that is not listed."@en ;
+    skos:definition "Any other published correction for drilling perturbations not listed in this vocabulary."@en ;
     skos:hiddenLabel "Other published correction (specify in comments)"@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Other published correction"@en ;
-    skos:scopeNote "Give the author or DOI of the correction in the comments."@en ;
-    skos:topConceptOf ihfc:temperature-correction ;
-.
-
-:uncorrected
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "No correction for drilling perturbations was applied to the temperature."@en ;
-    skos:hiddenLabel "not corrected"@en ;
-    skos:inScheme ihfc:temperature-correction ;
-    skos:prefLabel "Not corrected"@en ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, give the author(s) or DOI of the correction in the comment field."@en ;
     skos:topConceptOf ihfc:temperature-correction ;
 .
 
 :unspecified
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "A correction was applied but the method is not specified."@en ;
+    skos:definition "A correction for drilling perturbations was applied, but no method name, citation or description identifies the method."@en ;
     skos:inScheme ihfc:temperature-correction ;
     skos:prefLabel "Unspecified"@en ;
+    skos:scopeNote "For use only when assessing previously published heat-flow data, where the source reports that a correction was applied but does not identify the method. For new data, record the correction method used."@en ;
     skos:topConceptOf ihfc:temperature-correction ;
 .
