@@ -46,9 +46,9 @@ The pressure and temperature conditions under which thermal conductivity was mea
 
 ### Thermal conductivity location
 
-- **Name:** `conductivity-location`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-location>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-location.ttl>
+- **Name:** `thermal-conductivity-location`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-location>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-location.ttl>
 
 Where the thermal conductivity used for a heat-flow value was measured, relative to the heat-flow site.
 
