@@ -18,11 +18,11 @@ automated quality checks possible, and supports the FAIR data principles.
 
 The vocabularies were developed during the restructuring of the GHFDB. They cover the method used
 to calculate a heat-flow value, the probe and exploration context, the geographic setting, the
-type of temperature measurement and its corrections, and the thermal conductivity parameters:
-source, location, measurement method, saturation state, measurement conditions, pressure and
-temperature correction, and averaging strategy.
+type of temperature measurement, the thermal state of the borehole and the corrections applied,
+and the thermal conductivity parameters: source, location, measurement method, saturation state,
+measurement conditions, pressure and temperature correction, and averaging strategy.
 
-There are fifteen vocabularies, each a SKOS (Simple Knowledge Organization System) concept scheme
+There are sixteen vocabularies, each a SKOS (Simple Knowledge Organization System) concept scheme
 written in RDF Turtle. Every vocabulary and concept has a persistent URI under
 `https://w3id.org/ihfc-iugg/vocabularies/` and an English label and definition. Translations
 are further language-tagged labels on the same concepts, so they never change a URI. The Turtle
@@ -156,6 +156,14 @@ Approach applied to correct a temperature measurement for drilling perturbations
 
 Methods used to measure or estimate the temperatures from which heat flow is derived.
 
+### Thermal state
+
+- **Name:** `thermal-state`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-state>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-state.ttl>
+
+Thermal state of the borehole or sediment at the time its temperatures were measured, relative to the undisturbed formation temperature.
+
 ## Using the vocabularies
 
 Each [release](https://github.com/ihfc-iugg/controlled-vocabularies/releases) carries every vocabulary
@@ -203,7 +211,7 @@ vocabulary, marked as deprecated, so data that refers to it keeps resolving.
 ## Repository structure
 
 ```text
-vocabularies/          the fifteen vocabularies, one Turtle file each: the only files edited
+vocabularies/          the sixteen vocabularies, one Turtle file each: the only files edited
 scripts/
   build_vocabularies.py  rewrites the Turtle files in their fixed layout, and exports them
 tests/                 the checks every vocabulary must pass

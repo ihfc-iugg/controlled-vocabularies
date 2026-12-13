@@ -89,6 +89,9 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
 
 ### Added
 
+- A thermal state vocabulary, `thermal-state`, recording whether the borehole or sediment was
+  at `equilibrium`, `perturbed` or in an `unknown` state when its temperatures were measured.
+  Agreed in https://github.com/ihfc-iugg/controlled-vocabularies/issues/73.
 - `outrigger-ewing` in the heat-flow probes: the Ewing outrigger probe used without a corer,
   which the 2026.03 submission template lists.
 - Two collections in the exploration methods: `excavation` (drilling, drilling and
