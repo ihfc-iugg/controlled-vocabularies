@@ -70,11 +70,11 @@ Techniques or approaches used to correct measured thermal conductivity to in-sit
 
 ### Thermal conductivity saturation state
 
-- **Name:** `conductivity-saturation`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-saturation>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-saturation.ttl>
+- **Name:** `thermal-conductivity-saturation`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-saturation>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-saturation.ttl>
 
-The saturation state of the rock when its thermal conductivity was measured.
+Saturation state of the rock or sediment for which thermal conductivity was determined.
 
 ### Thermal conductivity source
 

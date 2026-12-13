@@ -46,6 +46,14 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   defined in one pattern, with what it was derived for kept as a scope note. `other` asks for a
   short description of the correction in the data template's comment field, and `unspecified` is
   for previously published data only.
+- The thermal conductivity saturation states follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/57. The vocabulary's address is
+  now `thermal-conductivity-saturation` instead of `conductivity-saturation`, and concept
+  addresses move with it. Its definition reads "Saturation state of the rock or sediment for
+  which thermal conductivity was determined", and its scope note no longer names a template
+  field. Every concept's definition and the `saturated` collection's definition are rewritten,
+  `other` asks for a short description of the saturation state in the data template's comment
+  field, and `unspecified` is for previously published data only.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
