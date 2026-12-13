@@ -98,7 +98,7 @@ The strategy used to obtain thermal conductivity values for the depth interval o
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/exploration-method>
 - **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/exploration-method.ttl>
 
-The general means by which temperature sensors gained access to the rock, such as drilling, probing, mining or tunnelling.
+General means by which temperature sensors gained access to the subsurface rock or sediment, such as drilling, probing, mining or tunnelling.
 
 ### Exploration purpose
 
