@@ -53,62 +53,44 @@ ihfc:temperature-method
         <https://doi.org/10.5880/fidgeo.2025.042> ;
     rdfs:seeAlso <https://github.com/ihfc-iugg/controlled-vocabularies> ;
     skos:hasTopConcept
-        :BHT ,
-        :BHT-corrected ,
-        :BSR ,
-        :CPD ,
-        :DTS-corrected ,
-        :DTS-equilibrium ,
-        :DTS-perturbed ,
-        :EGRT ,
-        :GRT ,
-        :GTM ,
-        :HT-FT-corrected ,
-        :HT-FT-equilibrium ,
-        :HT-FT-perturbed ,
-        :ODTT-piston-corer ,
-        :ODTT-thermistor-probe ,
-        :RTD-corrected ,
-        :RTD-equilibrium ,
-        :RTD-perturbed ,
-        :log-corrected ,
-        :log-equilibrium ,
-        :log-perturbed ,
+        :bottom-hole-temperature ,
+        :bottom-simulating-reflector ,
+        :curie-point-depth ,
+        :distributed-temperature-sensing ,
+        :enhanced-geothermal-response-test ,
+        :geothermal-response-test ,
+        :geothermometry ,
+        :hydraulic-test ,
+        :odtt-piston-corer ,
+        :odtt-thermistor-probe ,
         :other ,
-        :surface ,
+        :resistance-temperature-detector ,
+        :surface-temperature ,
+        :temperature-log ,
         :thermal-blanket ,
         :unspecified ,
         :xenolith ;
     skos:prefLabel "Temperature method"@en ;
-    skos:scopeNote "Lists the values allowed in the fields T_method_top and T_method_bottom of the Global Heat Flow Database."@en ;
+    skos:scopeNote "Different methods can be used to determine the temperatures at different depths within a heat-flow interval, for example at its top and its bottom."@en ;
 .
 
 :bottom
     a skos:Collection ;
     skos:definition "Values accepted for the method used to determine the temperature at the bottom of the heat-flow interval (T_method_bottom)."@en ;
     skos:member
-        :BHT ,
-        :BHT-corrected ,
-        :BSR ,
-        :CPD ,
-        :DTS-corrected ,
-        :DTS-equilibrium ,
-        :DTS-perturbed ,
-        :EGRT ,
-        :GRT ,
-        :GTM ,
-        :HT-FT-corrected ,
-        :HT-FT-equilibrium ,
-        :HT-FT-perturbed ,
-        :ODTT-piston-corer ,
-        :ODTT-thermistor-probe ,
-        :RTD-corrected ,
-        :RTD-equilibrium ,
-        :RTD-perturbed ,
-        :log-corrected ,
-        :log-equilibrium ,
-        :log-perturbed ,
+        :bottom-hole-temperature ,
+        :bottom-simulating-reflector ,
+        :curie-point-depth ,
+        :distributed-temperature-sensing ,
+        :enhanced-geothermal-response-test ,
+        :geothermal-response-test ,
+        :geothermometry ,
+        :hydraulic-test ,
+        :odtt-piston-corer ,
+        :odtt-thermistor-probe ,
         :other ,
+        :resistance-temperature-detector ,
+        :temperature-log ,
         :thermal-blanket ,
         :unspecified ,
         :xenolith ;
@@ -119,75 +101,31 @@ ihfc:temperature-method
     a skos:Collection ;
     skos:definition "Temperatures recorded continuously along the borehole."@en ;
     skos:member
-        :DTS-corrected ,
-        :DTS-equilibrium ,
-        :DTS-perturbed ,
-        :log-corrected ,
-        :log-equilibrium ,
-        :log-perturbed ;
+        :distributed-temperature-sensing ,
+        :temperature-log ;
     skos:prefLabel "Continuous logs"@en ;
-.
-
-:corrected
-    a skos:Collection ;
-    skos:definition "Temperatures measured in a perturbed borehole and corrected for the perturbation."@en ;
-    skos:member
-        :BHT-corrected ,
-        :DTS-corrected ,
-        :HT-FT-corrected ,
-        :RTD-corrected ,
-        :log-corrected ;
-    skos:prefLabel "Corrected"@en ;
-.
-
-:equilibrium
-    a skos:Collection ;
-    skos:definition "Temperatures measured in a borehole at thermal equilibrium."@en ;
-    skos:member
-        :DTS-equilibrium ,
-        :HT-FT-equilibrium ,
-        :RTD-equilibrium ,
-        :log-equilibrium ;
-    skos:prefLabel "Equilibrium"@en ;
 .
 
 :estimated
     a skos:Collection ;
     skos:definition "Temperatures estimated from other observations instead of measured."@en ;
     skos:member
-        :BSR ,
-        :CPD ,
-        :GTM ,
+        :bottom-simulating-reflector ,
+        :curie-point-depth ,
+        :geothermometry ,
         :xenolith ;
     skos:prefLabel "Estimated"@en ;
-.
-
-:perturbed
-    a skos:Collection ;
-    skos:definition "Temperatures measured in a borehole that is still thermally perturbed, and not corrected."@en ;
-    skos:member
-        :BHT ,
-        :DTS-perturbed ,
-        :HT-FT-perturbed ,
-        :RTD-perturbed ,
-        :log-perturbed ;
-    skos:prefLabel "Perturbed"@en ;
 .
 
 :point-measurement
     a skos:Collection ;
     skos:definition "Temperatures measured at single points rather than logged continuously."@en ;
     skos:member
-        :BHT ,
-        :BHT-corrected ,
-        :HT-FT-corrected ,
-        :HT-FT-equilibrium ,
-        :HT-FT-perturbed ,
-        :ODTT-piston-corer ,
-        :ODTT-thermistor-probe ,
-        :RTD-corrected ,
-        :RTD-equilibrium ,
-        :RTD-perturbed ,
+        :bottom-hole-temperature ,
+        :hydraulic-test ,
+        :odtt-piston-corer ,
+        :odtt-thermistor-probe ,
+        :resistance-temperature-detector ,
         :thermal-blanket ;
     skos:prefLabel "Single measurements"@en ;
 .
@@ -196,63 +134,46 @@ ihfc:temperature-method
     a skos:Collection ;
     skos:definition "Values accepted for the method used to determine the temperature at the top of the heat-flow interval (T_method_top)."@en ;
     skos:member
-        :BHT ,
-        :BHT-corrected ,
-        :BSR ,
-        :CPD ,
-        :DTS-corrected ,
-        :DTS-equilibrium ,
-        :DTS-perturbed ,
-        :EGRT ,
-        :GRT ,
-        :GTM ,
-        :HT-FT-corrected ,
-        :HT-FT-equilibrium ,
-        :HT-FT-perturbed ,
-        :ODTT-piston-corer ,
-        :ODTT-thermistor-probe ,
-        :RTD-corrected ,
-        :RTD-equilibrium ,
-        :RTD-perturbed ,
-        :log-corrected ,
-        :log-equilibrium ,
-        :log-perturbed ,
+        :bottom-hole-temperature ,
+        :bottom-simulating-reflector ,
+        :curie-point-depth ,
+        :distributed-temperature-sensing ,
+        :enhanced-geothermal-response-test ,
+        :geothermal-response-test ,
+        :geothermometry ,
+        :hydraulic-test ,
+        :odtt-piston-corer ,
+        :odtt-thermistor-probe ,
         :other ,
-        :surface ,
+        :resistance-temperature-detector ,
+        :surface-temperature ,
+        :temperature-log ,
         :thermal-blanket ,
         :unspecified ,
         :xenolith ;
     skos:prefLabel "Temperature method (top)"@en ;
 .
 
-:BHT
+:bottom-hole-temperature
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured at the bottom of a borehole shortly after drilling stops, not corrected for the cooling caused by drilling."@en ;
-    skos:hiddenLabel "BHT"@en ;
+    skos:definition "Temperature measured at the bottom of a borehole."@en ;
+    skos:hiddenLabel
+        "BHT"@en ,
+        "BHT-corrected"@en ,
+        "Bottom-hole temperature, corrected"@en ,
+        "Bottom-hole temperature, uncorrected"@en ,
+        "cBHT"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "BHT" ;
-    skos:prefLabel "Bottom-hole temperature, uncorrected"@en ;
-    skos:related :BHT-corrected ;
+    skos:prefLabel "Bottom-hole temperature"@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:BHT-corrected
+:bottom-simulating-reflector
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured at the bottom of a borehole, corrected for the cooling caused by drilling."@en ;
-    skos:hiddenLabel "cBHT"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "cBHT" ;
-    skos:prefLabel "Bottom-hole temperature, corrected"@en ;
-    skos:related :BHT ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:BSR
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature estimated from the depth of a bottom-simulating seismic reflector, which marks the base of the gas hydrate stability zone."@en ;
+    skos:definition "Temperature estimated from gas hydrate phase equilibrium at the pressure corresponding to the depth of a bottom-simulating reflector interpreted as the base of the gas hydrate stability zone."@en ;
     skos:hiddenLabel "BSR"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "BSR" ;
@@ -260,10 +181,10 @@ ihfc:temperature-method
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:CPD
+:curie-point-depth
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature estimated from the Curie point depth, the depth at which rocks lose their magnetisation."@en ;
+    skos:definition "Temperature estimated by assigning the Curie temperature of the assumed dominant magnetic mineral to the depth interpreted as its Curie isotherm."@en ;
     skos:hiddenLabel "CPD"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "CPD" ;
@@ -271,64 +192,50 @@ ihfc:temperature-method
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:DTS-corrected
+:distributed-temperature-sensing
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured with distributed temperature sensing (DTS) in a perturbed borehole, corrected for the perturbation."@en ;
-    skos:hiddenLabel "cDTS"@en ;
+    skos:definition "Temperature measured with distributed temperature sensing along an optical fibre in a borehole."@en ;
+    skos:hiddenLabel
+        "DTS"@en ,
+        "DTS-corrected"@en ,
+        "DTS-equilibrium"@en ,
+        "DTS-perturbed"@en ,
+        "DTSeq"@en ,
+        "DTSpert"@en ,
+        "Distributed temperature sensing, corrected"@en ,
+        "Distributed temperature sensing, equilibrium"@en ,
+        "Distributed temperature sensing, perturbed"@en ,
+        "cDTS"@en ;
     skos:inScheme ihfc:temperature-method ;
-    skos:notation "cDTS" ;
-    skos:prefLabel "Distributed temperature sensing, corrected"@en ;
-    skos:related :DTS-perturbed ;
+    skos:notation "DTS" ;
+    skos:prefLabel "Distributed temperature sensing"@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:DTS-equilibrium
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured with distributed temperature sensing (DTS) in a borehole at thermal equilibrium."@en ;
-    skos:hiddenLabel "DTSeq"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "DTSeq" ;
-    skos:prefLabel "Distributed temperature sensing, equilibrium"@en ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:DTS-perturbed
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured with distributed temperature sensing (DTS) in a borehole that is still thermally perturbed."@en ;
-    skos:hiddenLabel "DTSpert"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "DTSpert" ;
-    skos:prefLabel "Distributed temperature sensing, perturbed"@en ;
-    skos:related :DTS-corrected ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:EGRT
+:enhanced-geothermal-response-test
     a skos:Concept ;
     skos:definition "Temperature derived from an enhanced geothermal response test, a geothermal response test that also measures temperature along the depth of the borehole, for example with optical fibre."@en ;
     skos:hiddenLabel "EGRT"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "EGRT" ;
     skos:prefLabel "Enhanced geothermal response test"@en ;
-    skos:related :GRT ;
+    skos:related :geothermal-response-test ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:GRT
+:geothermal-response-test
     a skos:Concept ;
     skos:definition "Temperature derived from a geothermal response test, in which fluid is circulated through a borehole heat exchanger and its temperature change is monitored."@en ;
     skos:hiddenLabel "GRT"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "GRT" ;
     skos:prefLabel "Geothermal response test"@en ;
-    skos:related :EGRT ;
+    skos:related :enhanced-geothermal-response-test ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:GTM
+:geothermometry
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Temperature estimated from the chemistry or mineral content of fluids or rocks."@en ;
@@ -339,92 +246,47 @@ ihfc:temperature-method
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:HT-FT-corrected
+:hydraulic-test
     a skos:Concept ;
     dcterms:source <https://doi.org/10.5880/fidgeo.2025.042> ;
-    skos:definition "Formation temperature measured during a hydraulic test, such as a drill-stem test or an aquifer test, under perturbed conditions and corrected for the perturbation."@en ;
-    skos:hiddenLabel "cHT-FT"@en ;
+    skos:definition "Formation temperature measured during a hydraulic test, such as a drill-stem test or an aquifer test."@en ;
+    skos:hiddenLabel
+        "HT-FT"@en ,
+        "HT-FT-corrected"@en ,
+        "HT-FT-equilibrium"@en ,
+        "HT-FT-perturbed"@en ,
+        "HT-FTeq"@en ,
+        "HT-FTpert"@en ,
+        "Hydraulic test formation temperature, corrected"@en ,
+        "Hydraulic test formation temperature, equilibrium"@en ,
+        "Hydraulic test formation temperature, perturbed"@en ,
+        "cHT-FT"@en ;
     skos:inScheme ihfc:temperature-method ;
-    skos:notation "cHT-FT" ;
-    skos:prefLabel "Hydraulic test formation temperature, corrected"@en ;
-    skos:related :HT-FT-perturbed ;
+    skos:notation "HT-FT" ;
+    skos:prefLabel "Hydraulic test formation temperature"@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:HT-FT-equilibrium
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.5880/fidgeo.2025.042> ;
-    skos:definition "Formation temperature measured during a hydraulic test, such as a drill-stem test or an aquifer test, at thermal equilibrium."@en ;
-    skos:hiddenLabel "HT-FTeq"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "HT-FTeq" ;
-    skos:prefLabel "Hydraulic test formation temperature, equilibrium"@en ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:HT-FT-perturbed
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.5880/fidgeo.2025.042> ;
-    skos:definition "Formation temperature measured during a hydraulic test, such as a drill-stem test or an aquifer test, under thermally perturbed conditions."@en ;
-    skos:hiddenLabel "HT-FTpert"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "HT-FTpert" ;
-    skos:prefLabel "Hydraulic test formation temperature, perturbed"@en ;
-    skos:related :HT-FT-corrected ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:log-corrected
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Continuous temperature logging in a perturbed borehole, corrected for the perturbation."@en ;
-    skos:hiddenLabel "cLOG"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "cLOG" ;
-    skos:prefLabel "Temperature log, corrected"@en ;
-    skos:related :log-perturbed ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:log-equilibrium
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Continuous temperature logging in a borehole at thermal equilibrium, using a semiconductor transducer or thermistor probe."@en ;
-    skos:hiddenLabel "LOGeq"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "LOGeq" ;
-    skos:prefLabel "Temperature log, equilibrium"@en ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:log-perturbed
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Continuous temperature logging in a borehole that is not at thermal equilibrium, using a semiconductor transducer or thermistor probe."@en ;
-    skos:hiddenLabel "LOGpert"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "LOGpert" ;
-    skos:prefLabel "Temperature log, perturbed"@en ;
-    skos:related :log-corrected ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:ODTT-piston-corer
+:odtt-piston-corer
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Temperature measured with the ocean drilling temperature tool mounted on a piston corer."@en ;
-    skos:hiddenLabel "ODTT-PC"@en ;
+    skos:hiddenLabel
+        "ODTT-PC"@en ,
+        "ODTT-piston-corer"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "ODTT-PC" ;
     skos:prefLabel "Ocean drilling temperature tool, piston corer"@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:ODTT-thermistor-probe
+:odtt-thermistor-probe
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
     skos:definition "Temperature measured with the ocean drilling temperature tool as a thermistor probe."@en ;
-    skos:hiddenLabel "ODTT-TP"@en ;
+    skos:hiddenLabel
+        "ODTT-TP"@en ,
+        "ODTT-thermistor-probe"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "ODTT-TP" ;
     skos:prefLabel "Ocean drilling temperature tool, thermistor probe"@en ;
@@ -438,60 +300,72 @@ ihfc:temperature-method
     skos:hiddenLabel "Other (specify in comments)"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:prefLabel "Other"@en ;
-    skos:scopeNote "Specify the method in the comments."@en ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, briefly describe the method in the comment field."@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:RTD-corrected
+:resistance-temperature-detector
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured with a resistance temperature detector (RTD) under perturbed conditions, corrected for the perturbation."@en ;
-    skos:hiddenLabel "cRTD"@en ;
+    skos:definition "Temperature measured with a resistance temperature detector in a borehole."@en ;
+    skos:hiddenLabel
+        "RTD"@en ,
+        "RTD-corrected"@en ,
+        "RTD-equilibrium"@en ,
+        "RTD-perturbed"@en ,
+        "RTDeq"@en ,
+        "RTDpert"@en ,
+        "Resistance temperature detector, corrected"@en ,
+        "Resistance temperature detector, equilibrium"@en ,
+        "Resistance temperature detector, perturbed"@en ,
+        "cRTD"@en ;
     skos:inScheme ihfc:temperature-method ;
-    skos:notation "cRTD" ;
-    skos:prefLabel "Resistance temperature detector, corrected"@en ;
-    skos:related :RTD-perturbed ;
+    skos:notation "RTD" ;
+    skos:prefLabel "Resistance temperature detector"@en ;
+    skos:scopeNote "Includes platinum resistance thermometers such as Pt100 and Pt1000, and records that do not state which sensor was used."@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
-:RTD-equilibrium
+:surface-temperature
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured with a resistance temperature detector (RTD) at thermal equilibrium."@en ;
-    skos:hiddenLabel "RTDeq"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "RTDeq" ;
-    skos:prefLabel "Resistance temperature detector, equilibrium"@en ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:RTD-perturbed
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature measured with a resistance temperature detector (RTD) under thermally perturbed conditions."@en ;
-    skos:hiddenLabel "RTDpert"@en ;
-    skos:inScheme ihfc:temperature-method ;
-    skos:notation "RTDpert" ;
-    skos:prefLabel "Resistance temperature detector, perturbed"@en ;
-    skos:related :RTD-corrected ;
-    skos:topConceptOf ihfc:temperature-method ;
-.
-
-:surface
-    a skos:Concept ;
-    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
+    skos:altLabel "Bottom-water temperature"@en ;
     skos:definition "Temperature measured at the ground surface or in the water at the seabed."@en ;
-    skos:hiddenLabel "SUR"@en ;
+    skos:hiddenLabel
+        "SUR"@en ,
+        "Surface or bottom-water temperature"@en ,
+        "surface"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "SUR" ;
-    skos:prefLabel "Surface or bottom-water temperature"@en ;
+    skos:prefLabel "Surface temperature"@en ;
+    skos:topConceptOf ihfc:temperature-method ;
+.
+
+:temperature-log
+    a skos:Concept ;
+    dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
+    skos:definition "Continuous temperature logging in a borehole, using a semiconductor transducer or thermistor probe."@en ;
+    skos:hiddenLabel
+        "LOG"@en ,
+        "LOGeq"@en ,
+        "LOGpert"@en ,
+        "Temperature log, corrected"@en ,
+        "Temperature log, equilibrium"@en ,
+        "Temperature log, perturbed"@en ,
+        "cLOG"@en ,
+        "log-corrected"@en ,
+        "log-equilibrium"@en ,
+        "log-perturbed"@en ;
+    skos:inScheme ihfc:temperature-method ;
+    skos:notation "LOG" ;
+    skos:prefLabel "Temperature log"@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
 :thermal-blanket
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "Temperature recorded with a thermal blanket, a water-saturated, thermistor-equipped foam laid over unsedimented seafloor rock, from below and at the top of the blanket."@en ;
+    skos:definition "Temperature measured using thermistors positioned in or around a water-saturated thermal blanket placed on exposed seafloor rock."@en ;
     skos:hiddenLabel "BLK"@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:notation "BLK" ;
@@ -504,6 +378,7 @@ ihfc:temperature-method
     skos:definition "Temperature determination method not specified."@en ;
     skos:inScheme ihfc:temperature-method ;
     skos:prefLabel "Unspecified"@en ;
+    skos:scopeNote "For use only when assessing previously published heat-flow data, where the source does not identify how the temperature was determined. For new data, record the method used."@en ;
     skos:topConceptOf ihfc:temperature-method ;
 .
 
