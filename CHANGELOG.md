@@ -75,8 +75,8 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   `published-values`. Their old labels are kept as alternative labels and their old identifiers
   as hidden labels. Every definition is rewritten, `other` asks for the source in the data
   template's comment field, and `unspecified` is for previously published data only.
-  `mineral-computation` is deprecated, because estimating conductivity from mineral composition
-  is a method, and is no longer in any collection.
+  `mineral-computation` is removed, because estimating conductivity from mineral composition is a
+  method, not a source.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is

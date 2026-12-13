@@ -134,7 +134,6 @@ class TestConcepts:
             for subject, predicate, value in graph
             if isinstance(value, Literal)
             and predicate != SKOS.notation
-            and value.datatype is None
             and (not value.language or not value.strip())
         ]
         assert not wrong

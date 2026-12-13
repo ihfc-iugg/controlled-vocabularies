@@ -2,7 +2,6 @@ PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-source/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
@@ -51,7 +50,6 @@ ihfc:thermal-conductivity-source
         :core-samples-and-well-logs ,
         :drill-cuttings ,
         :in-situ ,
-        :mineral-computation ,
         :other ,
         :outcrop-samples ,
         :published-values ,
@@ -129,15 +127,6 @@ ihfc:thermal-conductivity-source
         "in-situ-probe"@en ;
     skos:inScheme ihfc:thermal-conductivity-source ;
     skos:prefLabel "In-situ sediment or rock"@en ;
-    skos:topConceptOf ihfc:thermal-conductivity-source ;
-.
-
-:mineral-computation
-    a skos:Concept ;
-    owl:deprecated true ;
-    skos:definition "The conductivity was calculated from the mineral composition of the rock, using the conductivities of the minerals."@en ;
-    skos:inScheme ihfc:thermal-conductivity-source ;
-    skos:prefLabel "Mineral computation"@en ;
     skos:topConceptOf ihfc:thermal-conductivity-source ;
 .
 
