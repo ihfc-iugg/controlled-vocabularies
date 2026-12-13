@@ -84,13 +84,13 @@ Saturation state of the rock or sediment for which thermal conductivity was dete
 
 Material or data from which thermal conductivity values were obtained.
 
-### Thermal conductivity strategy
+### Thermal conductivity averaging methodology
 
-- **Name:** `conductivity-strategy`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-strategy>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-strategy.ttl>
+- **Name:** `thermal-conductivity-strategy`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-strategy>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-strategy.ttl>
 
-The strategy used to obtain thermal conductivity values for the depth interval of a heat-flow determination.
+Strategy used to obtain a representative thermal conductivity for the depth interval of a heat-flow determination.
 
 ### Exploration method
 

@@ -97,6 +97,16 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   template's comment field, `unspecified` is for previously published data only, and the
   vocabulary's scope note says different methods can determine the temperatures at the top and
   the bottom of a heat-flow interval.
+- The thermal conductivity strategies follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/59. The vocabulary is now
+  `thermal-conductivity-strategy`, labelled "Thermal conductivity averaging methodology" with
+  "Thermal conductivity strategy" as an alternative label. `random` is now `sampling`,
+  `characterize` is `formation-characterization`, `well-log` is `well-log-interpretation` and
+  `computation` is `probe-computation`, with the old identifiers kept as hidden labels. Every
+  definition is rewritten around a representative thermal conductivity. The vocabulary's scope
+  note says the strategy does not depend on where the conductivity values come from, `other` asks
+  for the strategy in the data template's comment field, and `unspecified` is for previously
+  published data only.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
