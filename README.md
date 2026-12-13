@@ -62,11 +62,11 @@ Methods used to determine thermal conductivity, by laboratory measurement, in-si
 
 ### Thermal conductivity pressure and temperature function
 
-- **Name:** `conductivity-pt-function`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-pt-function>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-pt-function.ttl>
+- **Name:** `thermal-conductivity-pt-function`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-pt-function>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-pt-function.ttl>
 
-Functions used to correct measured thermal conductivity for the effects of pressure (p), temperature (T) or both (pT).
+Techniques or approaches used to correct measured thermal conductivity to in-situ pressure (p), temperature (T) or both (pT).
 
 ### Thermal conductivity saturation state
 
