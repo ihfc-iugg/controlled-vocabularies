@@ -66,6 +66,17 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   longer names a template field, `drilling-clustered`, `probing-clustered` and `other` say what
   to give in the data template's comment field, and `unspecified` is for previously published
   data only.
+- The thermal conductivity sources follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/58. Each source names what the
+  thermal conductivity was obtained from, not how. The vocabulary's address is now
+  `thermal-conductivity-source`, and its scope note naming a template field is removed.
+  `cutting-samples` is now `drill-cuttings`, `in-situ-probe` is `in-situ`, `well-log` is
+  `well-logs`, `core-log` is `core-samples-and-well-logs` and `assumed-from-literature` is
+  `published-values`. Their old labels are kept as alternative labels and their old identifiers
+  as hidden labels. Every definition is rewritten, `other` asks for the source in the data
+  template's comment field, and `unspecified` is for previously published data only.
+  `mineral-computation` is deprecated, because estimating conductivity from mineral composition
+  is a method, and is no longer in any collection.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
