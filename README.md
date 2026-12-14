@@ -18,11 +18,11 @@ automated quality checks possible, and supports the FAIR data principles.
 
 The vocabularies were developed during the restructuring of the GHFDB. They cover the method used
 to calculate a heat-flow value, the probe and exploration context, the geographic setting, the
-type of temperature measurement and its corrections, and the thermal conductivity parameters:
-source, location, measurement method, saturation state, measurement conditions, pressure and
-temperature correction, and averaging strategy.
+type of temperature measurement, the thermal state of the borehole and the corrections applied,
+and the thermal conductivity parameters: source, location, measurement method, saturation state,
+measurement conditions, pressure and temperature correction, and averaging strategy.
 
-There are fifteen vocabularies, each a SKOS (Simple Knowledge Organization System) concept scheme
+There are sixteen vocabularies, each a SKOS (Simple Knowledge Organization System) concept scheme
 written in RDF Turtle. Every vocabulary and concept has a persistent URI under
 `https://w3id.org/ihfc-iugg/vocabularies/` and an English label and definition. Translations
 are further language-tagged labels on the same concepts, so they never change a URI. The Turtle
@@ -46,9 +46,9 @@ The pressure and temperature conditions under which thermal conductivity was mea
 
 ### Thermal conductivity location
 
-- **Name:** `conductivity-location`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-location>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-location.ttl>
+- **Name:** `thermal-conductivity-location`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-location>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-location.ttl>
 
 Where the thermal conductivity used for a heat-flow value was measured, relative to the heat-flow site.
 
@@ -62,35 +62,35 @@ Methods used to determine thermal conductivity, by laboratory measurement, in-si
 
 ### Thermal conductivity pressure and temperature function
 
-- **Name:** `conductivity-pt-function`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-pt-function>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-pt-function.ttl>
+- **Name:** `thermal-conductivity-pt-function`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-pt-function>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-pt-function.ttl>
 
-Functions used to correct measured thermal conductivity for the effects of pressure (p), temperature (T) or both (pT).
+Techniques or approaches used to correct measured thermal conductivity to in-situ pressure (p), temperature (T) or both (pT).
 
 ### Thermal conductivity saturation state
 
-- **Name:** `conductivity-saturation`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-saturation>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-saturation.ttl>
+- **Name:** `thermal-conductivity-saturation`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-saturation>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-saturation.ttl>
 
-The saturation state of the rock when its thermal conductivity was measured.
+Saturation state of the rock or sediment for which thermal conductivity was determined.
 
 ### Thermal conductivity source
 
-- **Name:** `conductivity-source`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-source>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-source.ttl>
+- **Name:** `thermal-conductivity-source`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-source>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-source.ttl>
 
-The material or data the thermal conductivity values were obtained from, such as core samples, well logs or the literature.
+Material or data from which thermal conductivity values were obtained.
 
-### Thermal conductivity strategy
+### Thermal conductivity averaging methodology
 
-- **Name:** `conductivity-strategy`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-strategy>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-strategy.ttl>
+- **Name:** `thermal-conductivity-strategy`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-strategy>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-strategy.ttl>
 
-The strategy used to obtain thermal conductivity values for the depth interval of a heat-flow determination.
+Strategy used to obtain a representative thermal conductivity for the depth interval of a heat-flow determination.
 
 ### Exploration method
 
@@ -98,7 +98,7 @@ The strategy used to obtain thermal conductivity values for the depth interval o
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/exploration-method>
 - **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/exploration-method.ttl>
 
-The general means by which temperature sensors gained access to the rock, such as drilling, probing, mining or tunnelling.
+General means by which temperature sensors gained access to the subsurface rock or sediment, such as drilling, probing, mining or tunnelling.
 
 ### Exploration purpose
 
@@ -146,7 +146,7 @@ Types of probe used to measure heat flow, mainly in marine settings.
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/temperature-correction>
 - **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/temperature-correction.ttl>
 
-Methods used to correct measured temperatures for disturbances, such as those caused by drilling, before heat flow is derived.
+Approach applied to correct a temperature measurement for drilling perturbations.
 
 ### Temperature method
 
@@ -155,6 +155,14 @@ Methods used to correct measured temperatures for disturbances, such as those ca
 - **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/temperature-method.ttl>
 
 Methods used to measure or estimate the temperatures from which heat flow is derived.
+
+### Thermal state
+
+- **Name:** `thermal-state`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-state>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-state.ttl>
+
+Thermal state of the borehole or sediment at the time its temperatures were measured, relative to the undisturbed formation temperature.
 
 ## Using the vocabularies
 
@@ -203,7 +211,7 @@ vocabulary, marked as deprecated, so data that refers to it keeps resolving.
 ## Repository structure
 
 ```text
-vocabularies/          the fifteen vocabularies, one Turtle file each: the only files edited
+vocabularies/          the sixteen vocabularies, one Turtle file each: the only files edited
 scripts/
   build_vocabularies.py  rewrites the Turtle files in their fixed layout, and exports them
 tests/                 the checks every vocabulary must pass

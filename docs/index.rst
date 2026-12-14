@@ -6,7 +6,8 @@ Commission (IHFC) maintains for the Global Heat Flow Database (GHFDB) and relate
 data products. They set the permitted values for the metadata fields used when heat-flow data
 are submitted, validated, assessed for quality and published: the method used to calculate a
 heat-flow value, the probe and exploration context, the geographic setting, the type of
-temperature measurement and its corrections, and the thermal conductivity parameters.
+temperature measurement, the thermal state of the borehole and the corrections applied, and the
+thermal conductivity parameters.
 
 Each vocabulary is a SKOS concept scheme. Every vocabulary, concept and collection has a URI
 under ``https://w3id.org/ihfc-iugg/vocabularies/`` and a page on this site, with its RDF in

@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-strategy/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-strategy/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,10 +33,10 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:conductivity-strategy
+ihfc:thermal-conductivity-strategy
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
-    dcterms:description "The strategy used to obtain thermal conductivity values for the depth interval of a heat-flow determination."@en ;
+    dcterms:description "Strategy used to obtain a representative thermal conductivity for the depth interval of a heat-flow determination."@en ;
     dcterms:isPartOf <https://doi.org/10.5880/fidgeo.2026.065> ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -45,64 +45,70 @@ ihfc:conductivity-strategy
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     rdfs:seeAlso <https://github.com/ihfc-iugg/controlled-vocabularies> ;
+    skos:altLabel "Thermal conductivity strategy"@en ;
     skos:hasTopConcept
-        :characterize ,
-        :computation ,
+        :formation-characterization ,
         :other ,
-        :random ,
+        :probe-computation ,
+        :sampling ,
         :unspecified ,
-        :well-log ;
-    skos:prefLabel "Thermal conductivity strategy"@en ;
-    skos:scopeNote "Lists the values allowed in the field tc_strategy of the Global Heat Flow Database."@en ;
+        :well-log-interpretation ;
+    skos:prefLabel "Thermal conductivity averaging methodology"@en ;
+    skos:scopeNote "The same strategy applies whether the thermal conductivity values come from the heat-flow borehole, a nearby borehole or outcrop samples. Where they come from is recorded separately, as the thermal conductivity location."@en ;
 .
 
-:characterize
+:formation-characterization
     a skos:Concept ;
-    skos:definition "The conductivity of each formation in the heat-flow interval was characterized from samples, and the interval value was derived from the formation values."@en ;
-    skos:inScheme ihfc:conductivity-strategy ;
+    skos:definition "Representative thermal conductivity was determined by identifying the geological formations within the interval, determining a thermal conductivity for each, and averaging the formation values, typically weighted by thickness."@en ;
+    skos:hiddenLabel "characterize"@en ;
+    skos:inScheme ihfc:thermal-conductivity-strategy ;
     skos:prefLabel "Characterize formation conductivities"@en ;
-    skos:topConceptOf ihfc:conductivity-strategy ;
-.
-
-:computation
-    a skos:Concept ;
-    skos:definition "The conductivity over the heat-flow interval was computed from probe sensing measurements."@en ;
-    skos:inScheme ihfc:conductivity-strategy ;
-    skos:prefLabel "Computation from probe sensing"@en ;
-    skos:topConceptOf ihfc:conductivity-strategy ;
+    skos:topConceptOf ihfc:thermal-conductivity-strategy ;
 .
 
 :other
     a skos:Concept ;
-    skos:definition "The conductivity over the heat-flow interval was estimated by a strategy not listed here."@en ;
+    skos:definition "Representative thermal conductivity was obtained by a strategy not listed here."@en ;
     skos:hiddenLabel "Other (specify in comments)"@en ;
-    skos:inScheme ihfc:conductivity-strategy ;
+    skos:inScheme ihfc:thermal-conductivity-strategy ;
     skos:prefLabel "Other"@en ;
-    skos:scopeNote "Specify the strategy in the comments."@en ;
-    skos:topConceptOf ihfc:conductivity-strategy ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, briefly describe the strategy in the comment field."@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-strategy ;
 .
 
-:random
+:probe-computation
+    a skos:Concept ;
+    skos:definition "Representative thermal conductivity was computed from in-situ probe measurements."@en ;
+    skos:hiddenLabel "computation"@en ;
+    skos:inScheme ihfc:thermal-conductivity-strategy ;
+    skos:prefLabel "Computation from probe sensing"@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-strategy ;
+.
+
+:sampling
     a skos:Concept ;
     skos:altLabel "Random or periodic depth sampling (number)"@en ;
-    skos:definition "The conductivity was obtained from samples or measurements taken at random or regular depths along the heat-flow interval."@en ;
-    skos:inScheme ihfc:conductivity-strategy ;
+    skos:definition "Representative thermal conductivity was determined from samples or measurements taken at random or periodic depths, without regard for individual geological formations."@en ;
+    skos:hiddenLabel "random"@en ;
+    skos:inScheme ihfc:thermal-conductivity-strategy ;
     skos:prefLabel "Random or periodic depth sampling"@en ;
-    skos:topConceptOf ihfc:conductivity-strategy ;
+    skos:topConceptOf ihfc:thermal-conductivity-strategy ;
 .
 
 :unspecified
     a skos:Concept ;
-    skos:definition "The strategy used to estimate the conductivity is not specified."@en ;
-    skos:inScheme ihfc:conductivity-strategy ;
+    skos:definition "The strategy used to obtain the representative thermal conductivity is not specified."@en ;
+    skos:inScheme ihfc:thermal-conductivity-strategy ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:conductivity-strategy ;
+    skos:scopeNote "For use only when assessing previously published heat-flow data, where the source does not describe the strategy. For new data, record the strategy used."@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-strategy ;
 .
 
-:well-log
+:well-log-interpretation
     a skos:Concept ;
-    skos:definition "The conductivity over the heat-flow interval was derived by interpreting well logs."@en ;
-    skos:inScheme ihfc:conductivity-strategy ;
+    skos:definition "Representative thermal conductivity was derived by interpreting well logs."@en ;
+    skos:hiddenLabel "well-log"@en ;
+    skos:inScheme ihfc:thermal-conductivity-strategy ;
     skos:prefLabel "Well log interpretation"@en ;
-    skos:topConceptOf ihfc:conductivity-strategy ;
+    skos:topConceptOf ihfc:thermal-conductivity-strategy ;
 .
