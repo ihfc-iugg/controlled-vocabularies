@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-location/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-location/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -28,7 +28,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:conductivity-location
+ihfc:thermal-conductivity-location
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
     dcterms:description "Where the thermal conductivity used for a heat-flow value was measured, relative to the heat-flow site."@en ;
@@ -41,37 +41,54 @@ ihfc:conductivity-location
     skos:hasTopConcept
         :actual ,
         :literature ,
-        :other ;
+        :other ,
+        :unspecified ;
     skos:prefLabel "Thermal conductivity location"@en ;
-    skos:scopeNote "Lists the values allowed in the field tc_location of the Global Heat Flow Database."@en ;
 .
 
 :actual
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "The conductivity data come from the same location as the heat-flow determination."@en ;
-    skos:inScheme ihfc:conductivity-location ;
+    skos:definition "Thermal conductivity data were obtained at the location of the heat-flow determination."@en ;
+    skos:example
+        "Samples from the same probe site"@en ,
+        "Samples or logs from the same borehole"@en ;
+    skos:inScheme ihfc:thermal-conductivity-location ;
     skos:prefLabel "Actual heat-flow location"@en ;
-    skos:topConceptOf ihfc:conductivity-location ;
+    skos:topConceptOf ihfc:thermal-conductivity-location ;
 .
 
 :literature
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:altLabel "Literature/unspecified"@en ;
-    skos:definition "The conductivity comes from published values, or its location is not known."@en ;
+    skos:altLabel
+        "Literature or unspecified"@en ,
+        "Literature/unspecified"@en ;
+    skos:definition "Thermal conductivity values were taken from published literature rather than measured for this heat-flow determination."@en ;
     skos:hiddenLabel "Literature-unspecified"@en ;
-    skos:inScheme ihfc:conductivity-location ;
-    skos:prefLabel "Literature or unspecified"@en ;
-    skos:scopeNote "Use only when the thermal conductivity source is assumed from literature."@en ;
-    skos:topConceptOf ihfc:conductivity-location ;
+    skos:inScheme ihfc:thermal-conductivity-location ;
+    skos:prefLabel "Literature"@en ;
+    skos:scopeNote "Use when the thermal conductivity source is assumed from literature."@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-location ;
 .
 
 :other
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "The conductivity data come from a nearby or other location than the heat-flow determination."@en ;
-    skos:inScheme ihfc:conductivity-location ;
+    skos:definition "Thermal conductivity data were obtained at a location other than that of the heat-flow determination."@en ;
+    skos:example
+        "Outcrop samples from nearby"@en ,
+        "Samples or logs from a neighbouring borehole"@en ;
+    skos:inScheme ihfc:thermal-conductivity-location ;
     skos:prefLabel "Other location"@en ;
-    skos:topConceptOf ihfc:conductivity-location ;
+    skos:topConceptOf ihfc:thermal-conductivity-location ;
+.
+
+:unspecified
+    a skos:Concept ;
+    skos:definition "Location of the thermal conductivity data is not stated or not known."@en ;
+    skos:inScheme ihfc:thermal-conductivity-location ;
+    skos:prefLabel "Unspecified"@en ;
+    skos:scopeNote "For use only when assessing previously published heat-flow data, where the source does not say where the thermal conductivity data came from. For new data, record the location."@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-location ;
 .

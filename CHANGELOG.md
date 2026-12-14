@@ -77,6 +77,14 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   template's comment field, and `unspecified` is for previously published data only.
   `mineral-computation` is removed, because estimating conductivity from mineral composition is a
   method, not a source.
+- The thermal conductivity locations follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/54. The vocabulary's address is now
+  `thermal-conductivity-location`, and its scope note naming a template field is removed.
+  "Literature or unspecified" is split in two: `literature`, labelled "Literature", for values
+  taken from published literature, with "Literature or unspecified" and "Literature/unspecified"
+  kept as alternative labels, and a new `unspecified` for data whose location is not known, for
+  previously published data only. Every definition is rewritten, and the examples for `actual` and
+  `other` are in `skos:example`.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
