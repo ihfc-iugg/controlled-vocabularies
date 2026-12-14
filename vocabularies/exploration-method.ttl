@@ -36,7 +36,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 ihfc:exploration-method
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
-    dcterms:description "The general means by which temperature sensors gained access to the rock, such as drilling, probing, mining or tunnelling."@en ;
+    dcterms:description "General means by which temperature sensors gained access to the subsurface rock or sediment, such as drilling, probing, mining or tunnelling."@en ;
     dcterms:isPartOf <https://doi.org/10.5880/fidgeo.2026.065> ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -47,17 +47,15 @@ ihfc:exploration-method
     rdfs:seeAlso <https://github.com/ihfc-iugg/controlled-vocabularies> ;
     skos:hasTopConcept
         :drilling ,
-        :drilling-clustering ,
+        :drilling-clustered ,
         :indirect ,
         :mining ,
         :other ,
-        :probing-clustering ,
-        :probing-offshore ,
-        :probing-onshore ,
-        :tunneling ,
+        :probing ,
+        :probing-clustered ,
+        :tunnelling ,
         :unspecified ;
     skos:prefLabel "Exploration method"@en ;
-    skos:scopeNote "Lists the values allowed in the field explo_method of the Global Heat Flow Database."@en ;
 .
 
 :excavation
@@ -65,9 +63,9 @@ ihfc:exploration-method
     skos:definition "Exploration methods that reach the rock through an excavation: a borehole, a mine or a tunnel."@en ;
     skos:member
         :drilling ,
-        :drilling-clustering ,
+        :drilling-clustered ,
         :mining ,
-        :tunneling ;
+        :tunnelling ;
     skos:prefLabel "Excavation"@en ;
 .
 
@@ -75,43 +73,45 @@ ihfc:exploration-method
     a skos:Collection ;
     skos:definition "Exploration methods that push a probe into soft sediment, onshore or offshore. Their data are assessed as probe-sensing data (Fuchs et al., 2023, Table 4)."@en ;
     skos:member
-        :probing-clustering ,
-        :probing-offshore ,
-        :probing-onshore ;
+        :probing ,
+        :probing-clustered ;
     skos:prefLabel "Probe sensing"@en ;
 .
 
 :drilling
     a skos:Concept ;
-    skos:definition "The temperature sensors reached the rock through a borehole."@en ;
+    skos:definition "Temperature sensors reached the subsurface rock or sediment through a borehole."@en ;
     skos:inScheme ihfc:exploration-method ;
     skos:prefLabel "Drilling"@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .
 
-:drilling-clustering
+:drilling-clustered
     a skos:Concept ;
-    skos:definition "Drilling in which the entry stands for a cluster of boreholes close together rather than for a single borehole."@en ;
-    skos:hiddenLabel "Drilling-Clustering"@en ;
+    skos:definition "Temperature sensors reached the subsurface through several closely spaced boreholes, whose data are combined into a single heat-flow determination."@en ;
+    skos:hiddenLabel
+        "Drilling-Clustering"@en ,
+        "drilling-clustering"@en ;
     skos:inScheme ihfc:exploration-method ;
     skos:prefLabel "Drilling (clustered)"@en ;
-    skos:scopeNote "The name and borehole depth of each site should be specified in the comments, separated by semicolons."@en ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, give the name and depth of each borehole in the comment field."@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .
 
 :indirect
     a skos:Concept ;
     dcterms:source <https://doi.org/10.1016/j.tecto.2023.229976> ;
-    skos:definition "No sensor reached the rock. Subsurface temperature is estimated from other data, such as geothermometers (GTM), bottom-simulating reflectors (BSR) or Curie point depth (CPD)."@en ;
+    skos:altLabel "Indirect (GTM, BSR, CPD, etc.)"@en ;
+    skos:definition "No sensor reached the subsurface rock or sediment. Subsurface temperature is estimated from other data, such as geothermometry, a bottom-simulating reflector or the Curie point depth."@en ;
     skos:hiddenLabel "Indirect (GTM-BSR-CPD-etc.)"@en ;
     skos:inScheme ihfc:exploration-method ;
-    skos:prefLabel "Indirect (GTM, BSR, CPD, etc.)"@en ;
+    skos:prefLabel "Indirect estimation"@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .
 
 :mining
     a skos:Concept ;
-    skos:definition "The temperature sensors reached the rock through a mine."@en ;
+    skos:definition "Temperature sensors reached the rock through a mine."@en ;
     skos:inScheme ihfc:exploration-method ;
     skos:prefLabel "Mining"@en ;
     skos:topConceptOf ihfc:exploration-method ;
@@ -124,45 +124,48 @@ ihfc:exploration-method
     skos:hiddenLabel "Other (specify in comments)"@en ;
     skos:inScheme ihfc:exploration-method ;
     skos:prefLabel "Other"@en ;
-    skos:scopeNote "Specify the means of access in the comments."@en ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, briefly describe the means of access in the comment field."@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .
 
-:probing-clustering
+:probing
     a skos:Concept ;
-    skos:definition "Probing in which the entry stands for a cluster of probe penetrations close together rather than for a single penetration."@en ;
-    skos:hiddenLabel "Probing-Clustering"@en ;
+    skos:altLabel
+        "Probing (offshore, ocean)"@en ,
+        "Probing (onshore, lake, river, etc.)"@en ;
+    skos:definition "A temperature probe was inserted into unconsolidated sediment to measure the shallow temperature gradient over a few metres."@en ;
+    skos:hiddenLabel
+        "Probing (offshore-ocean)"@en ,
+        "Probing (offshore/ocean)"@en ,
+        "Probing (onshore-lake-river-etc.)"@en ,
+        "Probing (onshore/lake, river, etc.)"@en ,
+        "probing-offshore"@en ,
+        "probing-onshore"@en ;
+    skos:inScheme ihfc:exploration-method ;
+    skos:prefLabel "Probing"@en ;
+    skos:topConceptOf ihfc:exploration-method ;
+.
+
+:probing-clustered
+    a skos:Concept ;
+    skos:definition "Temperature probes were inserted into unconsolidated sediment at several closely spaced sites, whose data are combined into a single heat-flow determination."@en ;
+    skos:hiddenLabel
+        "Probing-Clustering"@en ,
+        "probing-clustering"@en ;
     skos:inScheme ihfc:exploration-method ;
     skos:prefLabel "Probing (clustered)"@en ;
-    skos:scopeNote "The name of each site should be specified in the comments, separated by semicolons."@en ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, give the name of each site in the comment field."@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .
 
-:probing-offshore
+:tunnelling
     a skos:Concept ;
-    skos:altLabel "Probing (offshore/ocean)"@en ;
-    skos:definition "A probe was pushed into soft sediment at the sea floor."@en ;
-    skos:hiddenLabel "Probing (offshore-ocean)"@en ;
+    skos:definition "Temperature sensors reached the rock through a tunnel."@en ;
+    skos:hiddenLabel
+        "Tunneling"@en ,
+        "tunneling"@en ;
     skos:inScheme ihfc:exploration-method ;
-    skos:prefLabel "Probing (offshore, ocean)"@en ;
-    skos:topConceptOf ihfc:exploration-method ;
-.
-
-:probing-onshore
-    a skos:Concept ;
-    skos:altLabel "Probing (onshore/lake, river, etc.)"@en ;
-    skos:definition "A probe was pushed into soft sediment on land or at the bed of a lake, river or other inland water."@en ;
-    skos:hiddenLabel "Probing (onshore-lake-river-etc.)"@en ;
-    skos:inScheme ihfc:exploration-method ;
-    skos:prefLabel "Probing (onshore, lake, river, etc.)"@en ;
-    skos:topConceptOf ihfc:exploration-method ;
-.
-
-:tunneling
-    a skos:Concept ;
-    skos:definition "The temperature sensors reached the rock through a tunnel."@en ;
-    skos:inScheme ihfc:exploration-method ;
-    skos:prefLabel "Tunneling"@en ;
+    skos:prefLabel "Tunnelling"@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .
 
@@ -171,5 +174,6 @@ ihfc:exploration-method
     skos:definition "The means of access is not stated or not known."@en ;
     skos:inScheme ihfc:exploration-method ;
     skos:prefLabel "Unspecified"@en ;
+    skos:scopeNote "For use only when assessing previously published heat-flow data, where the source does not say how the sensors reached the subsurface. For new data, record the exploration method."@en ;
     skos:topConceptOf ihfc:exploration-method ;
 .

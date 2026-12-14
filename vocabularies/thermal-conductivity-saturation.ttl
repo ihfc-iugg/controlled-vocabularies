@@ -1,4 +1,4 @@
-PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/conductivity-saturation/>
+PREFIX : <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-saturation/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX ihfc: <https://w3id.org/ihfc-iugg/vocabularies/>
@@ -33,10 +33,10 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     foaf:name "GFZ Helmholtz Centre for Geosciences"@en ;
 .
 
-ihfc:conductivity-saturation
+ihfc:thermal-conductivity-saturation
     a skos:ConceptScheme ;
     dcterms:creator <https://ihfc-iugg.org/> ;
-    dcterms:description "The saturation state of the rock when its thermal conductivity was measured."@en ;
+    dcterms:description "Saturation state of the rock or sediment for which thermal conductivity was determined."@en ;
     dcterms:isPartOf <https://doi.org/10.5880/fidgeo.2026.065> ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -54,12 +54,11 @@ ihfc:conductivity-saturation
         :saturated-measured ,
         :unspecified ;
     skos:prefLabel "Thermal conductivity saturation state"@en ;
-    skos:scopeNote "Lists the values allowed in the field tc_saturation of the Global Heat Flow Database."@en ;
 .
 
 :saturated
     a skos:Collection ;
-    skos:definition "Saturation states in which the conductivity is that of rock whose pores are filled with fluid, measured or calculated."@en ;
+    skos:definition "Saturation states in which thermal conductivity is that of rock or sediment whose pores are filled with fluid, measured or calculated."@en ;
     skos:member
         :saturated-calculated ,
         :saturated-in-situ ,
@@ -72,11 +71,11 @@ ihfc:conductivity-saturation
     dcterms:source
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
-    skos:definition "The rocks were technically dried before the measurement."@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:definition "Thermal conductivity was measured on samples that were technically dried before the measurement."@en ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "drymeas" ;
     skos:prefLabel "Dry measured"@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
 
 :other
@@ -84,13 +83,13 @@ ihfc:conductivity-saturation
     dcterms:source
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
-    skos:definition "The saturation state is not one of the listed states."@en ;
+    skos:definition "Thermal conductivity was determined for a saturation state not listed here."@en ;
     skos:hiddenLabel "Other (specify in comments)"@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "other" ;
     skos:prefLabel "Other"@en ;
-    skos:scopeNote "Specify the saturation state in the comments."@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:scopeNote "When selecting this option in the Global Heat Flow Database data template, briefly describe the saturation state in the comment field."@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
 
 :recovered
@@ -98,11 +97,11 @@ ihfc:conductivity-saturation
     dcterms:source
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
-    skos:definition "The rocks were preserved and measured in a state close to their natural saturation."@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:definition "Thermal conductivity was measured on samples that were preserved after recovery, close to their natural saturation state."@en ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "recov" ;
     skos:prefLabel "Recovered"@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
 
 :saturated-calculated
@@ -110,11 +109,11 @@ ihfc:conductivity-saturation
     dcterms:source
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
-    skos:definition "The conductivity was calculated from dry-measured rocks, the porosity and the pore-filling fluid."@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:definition "Thermal conductivity was calculated from measurements on dry samples, their porosity and the pore-filling fluid."@en ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "satcalc" ;
     skos:prefLabel "Saturated calculated"@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
 
 :saturated-in-situ
@@ -123,11 +122,11 @@ ihfc:conductivity-saturation
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
     skos:altLabel "Saturated measured insitu"@en ;
-    skos:definition "The conductivity was measured on saturated material in the ground, by probe sensing or in marine measurements."@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:definition "Thermal conductivity was measured in situ on naturally saturated sediment or rock, by probe sensing or in marine measurements."@en ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "insitusatmeas" ;
     skos:prefLabel "Saturated measured in-situ"@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
 
 :saturated-measured
@@ -135,18 +134,19 @@ ihfc:conductivity-saturation
     dcterms:source
         <https://doi.org/10.1016/j.tecto.2023.229976> ,
         <https://doi.org/10.31214/ijthfa.v4i1.62> ;
-    skos:definition "The rocks were technically saturated completely before the measurement."@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:definition "Thermal conductivity was measured in the laboratory on samples that were technically saturated completely before the measurement."@en ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "satmeas" ;
     skos:prefLabel "Saturated measured"@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
 
 :unspecified
     a skos:Concept ;
     skos:definition "The saturation state is not specified."@en ;
-    skos:inScheme ihfc:conductivity-saturation ;
+    skos:inScheme ihfc:thermal-conductivity-saturation ;
     skos:notation "unspec" ;
     skos:prefLabel "Unspecified"@en ;
-    skos:topConceptOf ihfc:conductivity-saturation ;
+    skos:scopeNote "For use only when assessing previously published heat-flow data, where the source does not report the saturation state. For new data, record the saturation state."@en ;
+    skos:topConceptOf ihfc:thermal-conductivity-saturation ;
 .
