@@ -85,15 +85,24 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   kept as alternative labels, and a new `unspecified` for data whose location is not known, for
   previously published data only. Every definition is rewritten, and the examples for `actual` and
   `other` are in `skos:example`.
+- The temperature methods follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/66. Each method is one concept,
+  no longer split into equilibrium, perturbed and corrected variants, so the vocabulary has 17
+  concepts instead of 26. Identifiers are spelled out (`temperature-log`,
+  `distributed-temperature-sensing`, `bottom-hole-temperature`, `surface-temperature`, ...) and
+  each concept has one notation (`LOG`, `DTS`, `BHT`, `SUR`, ...). The former codes, identifiers
+  and labels (`LOGeq`, `cBHT`, `log-equilibrium`, "Temperature log, perturbed") are hidden labels
+  on the concept they merged into. The `equilibrium`, `perturbed` and `corrected` collections are
+  gone. Definitions follow the review, `other` asks for a short description in the data
+  template's comment field, `unspecified` is for previously published data only, and the
+  vocabulary's scope note says different methods can determine the temperatures at the top and
+  the bottom of a heat-flow interval.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
     `outrigger-lister-corer`, the probes used with a corer. A plain name is a probe used
     without one, so `outrigger-autonomous-no-corer` is `outrigger-autonomous` and
     `outrigger-autonomous-with-corer` is `outrigger-autonomous-corer`.
-  - The temperature methods spell out their states: `LOGeq` is `log-equilibrium`, `DTSpert`
-    is `DTS-perturbed` and `cBHT` is `BHT-corrected`. Shortened words become words: `XEN`
-    is `xenolith`, `BLK` is `thermal-blanket` and `SUR` is `surface`.
   - `not-corrected` and `notCorrected` are `uncorrected`, `not-recognized` is
     `unrecognized` and `present-not-significant` is `present-insignificant`.
   - The pressure and temperature functions start with `T`, `p` or `pT`, so one author's
