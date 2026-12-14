@@ -78,11 +78,11 @@ Saturation state of the rock or sediment for which thermal conductivity was dete
 
 ### Thermal conductivity source
 
-- **Name:** `conductivity-source`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-source>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-source.ttl>
+- **Name:** `thermal-conductivity-source`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-source>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-source.ttl>
 
-The material or data the thermal conductivity values were obtained from, such as core samples, well logs or the literature.
+Material or data from which thermal conductivity values were obtained.
 
 ### Thermal conductivity strategy
 
