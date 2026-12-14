@@ -38,7 +38,7 @@ follows [`docs/contributing/standards/documentation.md`](docs/contributing/stand
 ### Article VII — Dependency discipline
 A new dependency needs a stated reason. The vocabularies depend on rdflib and nothing else.
 Development uses pytest and pre-commit, and the documentation site uses sphinx-skos, which
-brings Sphinx and the furo theme, in the `docs` dependency group.
+brings Sphinx and the sphinx-daisyui theme, in the `docs` dependency group.
 
 ## Project articles
 
@@ -74,7 +74,7 @@ what the concept means may not.
 ### Article XIII — Stack
 Python 3.12 or later, managed with uv. rdflib reads and writes every file. pytest runs the
 checks, and pre-commit runs the linters. sphinx-skos builds the documentation site with
-Sphinx and the furo theme, from its settings in `pyproject.toml`. CI is this repository's own
+Sphinx and the sphinx-daisyui theme, from its settings in `pyproject.toml`. CI is this repository's own
 workflow.
 
 ## Quality bar
@@ -93,4 +93,4 @@ Read at review; applies to every change.
 
 ---
 
-**Version**: 4.0.1 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-11-11
+**Version**: 4.0.2 | **Ratified**: 2026-10-27 | **Last Amended**: 2026-12-14
