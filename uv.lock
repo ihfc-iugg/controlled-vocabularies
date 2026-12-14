@@ -268,7 +268,7 @@ dev = [
     { name = "pre-commit", specifier = ">=4" },
     { name = "pytest", specifier = ">=8" },
 ]
-docs = [{ name = "sphinx-skos", specifier = ">=0.6.0" }]
+docs = [{ name = "sphinx-skos", specifier = ">=0.6.1" }]
 
 [[package]]
 name = "imagesize"
@@ -684,7 +684,7 @@ wheels = [
 
 [[package]]
 name = "sphinx-skos"
-version = "0.6.0"
+version = "0.6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
@@ -694,9 +694,9 @@ dependencies = [
     { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "sphinx-daisyui" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/da/1e/8cfd6b051bbdfa5dca827429a2360c1aaf1531c65b3127bbd972947ca4aa/sphinx_skos-0.6.0.tar.gz", hash = "sha256:a4b8b0dd2e7a6a3709accba1c35e4ec626c5a023c00c33facc58b0d3973b3e08", size = 26743, upload-time = "2026-12-14T08:37:57.98Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/a9/a7387a2f75963f988e241e1b0d74c1859ae6f2e5d1cdb74587842fbbd817/sphinx_skos-0.6.1.tar.gz", hash = "sha256:aa8066ba787ec959690e421f984b077ae8daaa3dee84cde711c50861220099ea", size = 27413, upload-time = "2026-12-14T11:10:35.872Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/c2/f33ea1fed1b06f4a8fde766edf08fe5d4bceeaf7100eea8c5d7f4ff3a373/sphinx_skos-0.6.0-py3-none-any.whl", hash = "sha256:e1c70bc148cd3036f2f3aad1baa1639ef6f06cc36d0c31d6b226a94099be2df7", size = 30884, upload-time = "2026-12-14T08:37:56.922Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/af/10046585ab1e6794bee61b8bbe1947624461f141f1100291fd466f901e09/sphinx_skos-0.6.1-py3-none-any.whl", hash = "sha256:3ed7c4c7b2c76c8f5a9966645b9d315cb688b76ed07113d6eb9223992265e7e3", size = 31540, upload-time = "2026-12-14T11:10:34.852Z" },
 ]
 
 [[package]]
