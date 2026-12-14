@@ -48,4 +48,24 @@ CC BY 4.0, asks for credit wherever the vocabularies are reused.
    :hidden:
 
    Home <self>
-   catalogue/index
+
+.. toctree::
+   :hidden:
+   :caption: Catalogue
+
+   catalogue/heat-flow-method
+   catalogue/heat-flow-probe
+   catalogue/geographic-environment
+   catalogue/exploration-method
+   catalogue/exploration-purpose
+   catalogue/temperature-method
+   catalogue/temperature-correction
+   catalogue/thermal-state
+   catalogue/conductivity-method
+   catalogue/thermal-conductivity-source
+   catalogue/thermal-conductivity-location
+   catalogue/conductivity-condition
+   catalogue/thermal-conductivity-saturation
+   catalogue/thermal-conductivity-pt-function
+   catalogue/thermal-conductivity-strategy
+   catalogue/heat-flow-correction
