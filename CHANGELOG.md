@@ -122,6 +122,13 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   vocabularies, and concept addresses move with it. Every concept's definition is rewritten to
   say how thermal conductivity was measured, and the vocabulary no longer has a scope note naming
   a template field.
+- The geographic environments follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/62. `onshore-lake-river` is now
+  `onshore-inland-water`, labelled "Onshore (inland water)", and `offshore-marine` is
+  `offshore-oceanic`, labelled "Offshore (oceanic)". The old labels are kept as alternative labels
+  and the old identifiers as hidden labels. "Offshore (oceanic)" is defined by oceanic crust.
+  `unspecified` is removed. The vocabulary's scope note says it describes the setting of the
+  site, not the method used to determine heat flow.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
