@@ -61,7 +61,7 @@ CC BY 4.0, asks for credit wherever the vocabularies are reused.
    catalogue/temperature-method
    catalogue/temperature-correction
    catalogue/thermal-state
-   catalogue/conductivity-method
+   catalogue/thermal-conductivity-method
    catalogue/thermal-conductivity-source
    catalogue/thermal-conductivity-location
    catalogue/thermal-conductivity-measurement-condition
