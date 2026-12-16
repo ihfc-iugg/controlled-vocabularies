@@ -54,9 +54,9 @@ Where the thermal conductivity used for a heat-flow value was measured, relative
 
 ### Thermal conductivity method
 
-- **Name:** `conductivity-method`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-method>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-method.ttl>
+- **Name:** `thermal-conductivity-method`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-method>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-method.ttl>
 
 Methods used to determine thermal conductivity, by laboratory measurement, in-situ probe, well-log interpretation or estimation.
 
