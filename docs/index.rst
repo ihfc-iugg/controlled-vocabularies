@@ -64,7 +64,7 @@ CC BY 4.0, asks for credit wherever the vocabularies are reused.
    catalogue/thermal-conductivity-method
    catalogue/thermal-conductivity-source
    catalogue/thermal-conductivity-location
-   catalogue/conductivity-condition
+   catalogue/thermal-conductivity-measurement-condition
    catalogue/thermal-conductivity-saturation
    catalogue/thermal-conductivity-pt-function
    catalogue/thermal-conductivity-strategy

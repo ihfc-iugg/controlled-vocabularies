@@ -38,9 +38,9 @@ Creative Commons Attribution 4.0 International licence (CC BY 4.0).
 
 ### Thermal conductivity measurement condition
 
-- **Name:** `conductivity-condition`
-- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/conductivity-condition>
-- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/conductivity-condition.ttl>
+- **Name:** `thermal-conductivity-measurement-condition`
+- **URI:** <https://w3id.org/ihfc-iugg/vocabularies/thermal-conductivity-measurement-condition>
+- **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/thermal-conductivity-measurement-condition.ttl>
 
 The pressure and temperature conditions under which thermal conductivity was measured, and whether they were recorded, replicated or corrected to in-situ conditions.
 

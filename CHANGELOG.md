@@ -116,6 +116,12 @@ All notable changes to the vocabularies are recorded here. Versions are calendar
   note says the strategy does not depend on where the conductivity values come from, `other` asks
   for the strategy in the data template's comment field, and `unspecified` is for previously
   published data only.
+- The thermal conductivity measurement conditions follow their review in
+  https://github.com/ihfc-iugg/controlled-vocabularies/issues/53. The vocabulary is now
+  `thermal-conductivity-measurement-condition`, matching the other thermal conductivity
+  vocabularies, and concept addresses move with it. Every concept's definition is rewritten to
+  say how thermal conductivity was measured, and the vocabulary no longer has a scope note naming
+  a template field.
 - Some identifiers now say what the concept is:
   - `onshore-marine` is `onshore-lake-river`, for lakes and rivers on land.
   - `outrigger-ewing` is `outrigger-ewing-corer` and `outrigger-lister` is
