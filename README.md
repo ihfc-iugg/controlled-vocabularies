@@ -114,7 +114,7 @@ The main purpose of the original excavation that gave temperature sensors access
 - **URI:** <https://w3id.org/ihfc-iugg/vocabularies/geographic-environment>
 - **Source:** <https://github.com/ihfc-iugg/controlled-vocabularies/blob/main/vocabularies/geographic-environment.ttl>
 
-The basic geographic environment in which a heat-flow measurement was made, onshore or offshore.
+The geographic environment in which a heat-flow measurement was made.
 
 ### Correction flag
 
