@@ -258,6 +258,7 @@ dev = [
 ]
 docs = [
     { name = "sphinx-skos" },
+    { name = "sphinxcontrib-bibtex" },
 ]
 
 [package.metadata]
@@ -268,7 +269,10 @@ dev = [
     { name = "pre-commit", specifier = ">=4" },
     { name = "pytest", specifier = ">=8" },
 ]
-docs = [{ name = "sphinx-skos", specifier = ">=0.6.1" }]
+docs = [
+    { name = "sphinx-skos", specifier = ">=0.6.2" },
+    { name = "sphinxcontrib-bibtex", specifier = ">=2.6" },
+]
 
 [[package]]
 name = "imagesize"
@@ -298,6 +302,15 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz", hash = "sha256:0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d", size = 245115, upload-time = "2025-03-05T20:05:02.478Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl", hash = "sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67", size = 134899, upload-time = "2025-03-05T20:05:00.369Z" },
+]
+
+[[package]]
+name = "latexcodec"
+version = "3.0.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/dd/4270b2c5e2ee49316c3859e62293bd2ea8e382339d63ab7bbe9f39c0ec3b/latexcodec-3.0.1.tar.gz", hash = "sha256:e78a6911cd72f9dec35031c6ec23584de6842bfbc4610a9678868d14cdfb0357", size = 31222, upload-time = "2025-06-17T18:47:34.051Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b5/40/23569737873cc9637fd488606347e9dd92b9fa37ba4fcda1f98ee5219a97/latexcodec-3.0.1-py3-none-any.whl", hash = "sha256:a9eb8200bff693f0437a69581f7579eb6bca25c4193515c09900ce76451e452e", size = 18532, upload-time = "2025-06-17T18:47:30.726Z" },
 ]
 
 [[package]]
@@ -463,6 +476,33 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/3a/c3/6965c2690ddce885ec75121572d065a5b94c5a5d8d3e657927ecda9fd715/pre_commit-4.7.0.tar.gz", hash = "sha256:1f3deee12b914c8fa184bd2b5953391c2e4f36763e403d4a23dc9983fa7c6e86", size = 198120, upload-time = "2026-10-12T20:45:40.32Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/eb/83/ce0a196e4f7b20b11ce3aa1fc72fb973f64b7628d51c1b8aebad37fb7f81/pre_commit-4.7.0-py2.py3-none-any.whl", hash = "sha256:2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877", size = 226261, upload-time = "2026-10-12T20:45:38.858Z" },
+]
+
+[[package]]
+name = "pybtex"
+version = "0.26.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "latexcodec" },
+    { name = "pyyaml" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/4d/f5/f30da9c93f0fa6d619332b2f69597219b625f35780473a05164a9981fd9a/pybtex-0.26.1.tar.gz", hash = "sha256:2e5543bea424e60e9e42eef70bff597be48649d8f68ba061a7a092b2477d5464", size = 692991, upload-time = "2026-04-03T13:05:39.014Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/44/f6/775eb92e865b28cdb4ad1f2bed7a5446197516f76b58a950faa3be3fd08d/pybtex-0.26.1-py3-none-any.whl", hash = "sha256:e26c0412cc54f5f21b2a6d9d175762a2d2af9ccf3a8f651cdb89ec035db77aa1", size = 126134, upload-time = "2026-04-03T13:05:40.623Z" },
+]
+
+[[package]]
+name = "pybtex-docutils"
+version = "1.0.3"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
+    { name = "pybtex" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/7e/84/796ea94d26188a853660f81bded39f8de4cfe595130aef0dea1088705a11/pybtex-docutils-1.0.3.tar.gz", hash = "sha256:3a7ebdf92b593e00e8c1c538aa9a20bca5d92d84231124715acc964d51d93c6b", size = 18348, upload-time = "2023-08-22T18:47:54.833Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/11/b1/ce1f4596211efb5410e178a803f08e59b20bedb66837dcf41e21c54f9ec1/pybtex_docutils-1.0.3-py3-none-any.whl", hash = "sha256:8fd290d2ae48e32fcb54d86b0efb8d573198653c7e2447d5bec5847095f430b9", size = 6385, upload-time = "2023-08-22T06:43:20.513Z" },
 ]
 
 [[package]]
@@ -666,7 +706,7 @@ wheels = [
 
 [[package]]
 name = "sphinx-daisyui"
-version = "0.4.0"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
@@ -677,14 +717,14 @@ dependencies = [
     { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "sphinxcontrib-serializinghtml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/17/5e/05316ef85e168b311e42772f4b9cdfdaa117f26757690f7478072d594899/sphinx_daisyui-0.4.0.tar.gz", hash = "sha256:a8a2ff98ee01bec3a5c78c92e9c1c196086d492423426a91060d050bbdee520a", size = 129253, upload-time = "2026-12-11T19:22:25.904Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/83/71/2cec0e435c36b0eae914539e9156243471e8a371dc7ea224b409941cf0dd/sphinx_daisyui-0.6.0.tar.gz", hash = "sha256:22f7705a192dea117b18d53c8156c1b9891bb6ad21539d8024c429ce7e4b113b", size = 134322, upload-time = "2026-12-16T20:29:29.103Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/27/c1/a32419fff834d418ba23348717ec6813e06fdaae693b64783b46fc87ba8b/sphinx_daisyui-0.4.0-py3-none-any.whl", hash = "sha256:eb9582a88759cffc6eecbc6f9caba2177dff54a2fe06940e36deb07b5df72021", size = 129886, upload-time = "2026-12-11T19:22:24.797Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/57/5333715251d10b4805849714687b772ef432270b5a3944df75176620044f/sphinx_daisyui-0.6.0-py3-none-any.whl", hash = "sha256:65b1e063f6e9e4d5932e40028d8d83533eeda4438486a674d73724a78f2a1132", size = 135601, upload-time = "2026-12-16T20:29:27.49Z" },
 ]
 
 [[package]]
 name = "sphinx-skos"
-version = "0.6.1"
+version = "0.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
@@ -694,9 +734,9 @@ dependencies = [
     { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "sphinx-daisyui" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f2/a9/a7387a2f75963f988e241e1b0d74c1859ae6f2e5d1cdb74587842fbbd817/sphinx_skos-0.6.1.tar.gz", hash = "sha256:aa8066ba787ec959690e421f984b077ae8daaa3dee84cde711c50861220099ea", size = 27413, upload-time = "2026-12-14T11:10:35.872Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/7c/9a2b5f8be48ea3974a4d9d7a7c93f076e88cdde7eb4c4e86a45b64a804ad/sphinx_skos-0.6.2.tar.gz", hash = "sha256:8016e1042cf08607409037a6181d63db453159ac2e9fddcc72fcc0a5c6b01d46", size = 27408, upload-time = "2026-12-17T14:25:57.506Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/af/10046585ab1e6794bee61b8bbe1947624461f141f1100291fd466f901e09/sphinx_skos-0.6.1-py3-none-any.whl", hash = "sha256:3ed7c4c7b2c76c8f5a9966645b9d315cb688b76ed07113d6eb9223992265e7e3", size = 31540, upload-time = "2026-12-14T11:10:34.852Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/2b/9b7325bdeb09f3f3541024b9d73dcc1ef6cc1a7d6e204781f7786e04ea36/sphinx_skos-0.6.2-py3-none-any.whl", hash = "sha256:7d41420886ab0e943d944cc5c19c0b85c2da4b795dcb289f2a86759ab7abbbcb", size = 31542, upload-time = "2026-12-17T14:25:56.317Z" },
 ]
 
 [[package]]
@@ -706,6 +746,23 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/ba/6e/b837e84a1a704953c62ef8776d45c3e8d759876b4a84fe14eba2859106fe/sphinxcontrib_applehelp-2.0.0.tar.gz", hash = "sha256:2f29ef331735ce958efa4734873f084941970894c6090408b079c61b2e1c06d1", size = 20053, upload-time = "2024-07-29T01:09:00.465Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/5d/85/9ebeae2f76e9e77b952f4b274c27238156eae7979c5421fba91a28f4970d/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl", hash = "sha256:4cd3f0ec4ac5dd9c17ec65e9ab272c9b867ea77425228e68ecf08d6b28ddbdb5", size = 119300, upload-time = "2024-07-29T01:08:58.99Z" },
+]
+
+[[package]]
+name = "sphinxcontrib-bibtex"
+version = "2.7.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
+    { name = "pybtex" },
+    { name = "pybtex-docutils" },
+    { name = "sphinx", version = "9.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "sphinx", version = "9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/15/6a/8e0b2c2420286389e7fed78ff361ec30e2f1d58c8560af8d64df5e7b61e0/sphinxcontrib_bibtex-2.7.0.tar.gz", hash = "sha256:fee700f7aae29bb8f654c62913f00d34ac44fc0b8ca0fa67ac922ff4453addee", size = 120669, upload-time = "2026-05-06T09:29:24.935Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/52/c0/d28e62407f4733bbe0169287bc012f0ac3b4a2021066b285570654119c8b/sphinxcontrib_bibtex-2.7.0-py3-none-any.whl", hash = "sha256:28cf0ec7a957d1c7548d5749317ed472ce877e1b629f430f88e3789aa51f87b1", size = 40287, upload-time = "2026-05-06T09:29:23.253Z" },
 ]
 
 [[package]]
