@@ -215,7 +215,7 @@ vocabularies/          the sixteen vocabularies, one Turtle file each: the only 
 scripts/
   build_vocabularies.py  rewrites the Turtle files in their fixed layout, and exports them
 tests/                 the checks every vocabulary must pass
-docs/                  the documentation site's front page and logo
+docs/                  the documentation site's front page, logo, settings and references
 .github/workflows/
   checks.yml           runs the checks on every pull request
   publish.yml          creates a release and attaches its files
@@ -265,6 +265,11 @@ with its RDF beside it, under `catalogue/` at the same path as its URI: the page
 `catalogue/heat-flow-method/bullard/` on the site. Those pages are written on every build into
 `docs/catalogue/`, which is not committed, so a new vocabulary appears on the site with no
 other change. The front page, `docs/index.rst`, is the only page kept in `docs/`.
+
+`docs/conf.py` adds what the table cannot hold: it loads
+[sphinxcontrib-bibtex](https://sphinxcontrib-bibtex.readthedocs.io) beside sphinx-skos, so a page
+can cite a work with `` :cite:p:`key` `` and list its references with `.. bibliography::`. The
+works cited are BibTeX entries in `docs/references.bib`.
 
 ```bash
 uv run sphinx-skos build -W
