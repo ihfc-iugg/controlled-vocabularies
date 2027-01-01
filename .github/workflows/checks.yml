@@ -154,7 +154,7 @@ jobs:
         run: echo "::notice::The tests did not run, because the change needs none. See the Scope job."
 
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
       - name: Lint
         run: uv run pre-commit run --all-files --show-diff-on-failure
